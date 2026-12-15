@@ -1,6 +1,9 @@
 # AI Atlas Open Data / AI图鉴开放数据集
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![Sync dataset](https://github.com/viki476996451/ai-atlas-open-data/actions/workflows/sync-dataset.yml/badge.svg)](https://github.com/viki476996451/ai-atlas-open-data/actions/workflows/sync-dataset.yml)
+![Records](https://img.shields.io/badge/records-1%2C973-blue)
+![Updated](https://img.shields.io/badge/updated-daily-green)
 
 Free, open datasets of AI tools, AI free-tier deals and AI news, published by [AI Atlas (AI图鉴)](https://aitujian.cn/). No sign-up, no API key, no paywall — use them however you like, just credit the source.
 
@@ -8,22 +11,82 @@ Free, open datasets of AI tools, AI free-tier deals and AI news, published by [A
 
 ## Datasets / 数据集
 
+Counts as of 2026-12-15; the repository syncs daily (see [Update mechanism](#update-mechanism--更新机制)), so counts grow over time.
+
+条数为 2026-12-15 数据；本仓库每日自动同步（见[更新机制](#update-mechanism--更新机制)），条数会随时间增长。
+
 | File | Records | Description | Source site |
-| --- | --- | --- | --- |
-| [`tools.json`](dataset/tools.json) | 656 | AI tools directory: name, category, description (zh/en), tags, URL, pricing, region, heat | [aitujian.cn](https://aitujian.cn/) |
-| [`deals.json`](dataset/deals.json) | 165 | Free AI quotas & limited-time deals: title, detail (zh/en), validity, eligibility, source | [aispoils.com](https://aispoils.com/) |
+| --- | ---: | --- | --- |
+| [`tools.json`](dataset/tools.json) | 673 | AI tools directory: name, category, description (zh/en), tags, URL, pricing, region, heat | [aitujian.cn](https://aitujian.cn/) |
+| [`deals.json`](dataset/deals.json) | 1,150 | Free AI quotas & limited-time deals: title, detail, validity, eligibility, source | [aispoils.com](https://aispoils.com/) |
 | [`news.json`](dataset/news.json) | 150 | AI news headlines (zh/en), source tag, URL, date | [aitujian.cn/news.html](https://aitujian.cn/news.html) |
 
-Data refreshes hourly on the source sites; this repository is updated periodically. Counts grow over time.
-
-数据在源站每小时更新，本仓库定期同步；条目数会随时间增长。
-
-The four sister sites:
+The four sister sites / 四个姊妹站：
 
 - [AI图鉴 · AI Atlas](https://aitujian.cn/) — AI tools + daily news directory
 - [AI宝库 · AI Gem Box](https://aigembox.com/) — curated AI toolbox
 - [AI免费资源 · AI Spoils](https://aispoils.com/) — free AI quotas & deals
 - [AI免费大全 · AI Free Hubs](https://aifreehubs.com/) — free tools collection
+
+## Data dictionary / 数据字典
+
+Every file is `{"_meta": {...}, "items": [...]}`. `_meta` carries the publisher, license, source page/API, record count and sister sites. Fields that are empty on the source are omitted from that record.
+
+每个文件结构为 `{"_meta": {...}, "items": [...]}`，`_meta` 含发布方、许可、来源页/API、条数与姊妹站。源站为空的字段在该条记录中省略。
+
+### tools.json
+
+| Field | Type | Description |
+| --- | --- | --- |
+| `name` / `name_en` | string | Tool name (zh / en) 工具名（中/英） |
+| `category` | string | Category slug, e.g. `ai-writing`, `ai-image` 分类标识 |
+| `desc` / `desc_en` | string | Short description (zh / en) 简介（中/英） |
+| `tags` | string[] | Tags 标签 |
+| `url` | string | Official website 官网链接 |
+| `pricing` | string | Pricing model, e.g. free / freemium / paid 定价模式 |
+| `region` | string | Region / availability 地区 |
+| `slug` | string | Stable slug on aitujian.cn 站内唯一标识 |
+| `heat` | number | Popularity score on the source site 源站热度分 |
+
+### deals.json
+
+| Field | Type | Description |
+| --- | --- | --- |
+| `id` | string | Stable deal id 唯一标识 |
+| `name` | string | Provider / product name 服务商或产品名 |
+| `type` | string | Deal type: `api`, `app`, `vps`, `gpu`, `student`, `startup`, … 类型 |
+| `title` | string | Deal title 标题 |
+| `detail` | string | What you get, eligibility and caveats 内容、门槛与注意事项 |
+| `url` | string | Claim / official link 领取或官网链接 |
+| `valid` | string | Validity status on the source site, e.g. 长期有效 / 限时有效 有效状态 |
+| `source` | string | Where the deal was found 来源 |
+| `added` | string | Date added (YYYY-MM-DD) 收录日期 |
+| `timeliness` | string | Timeliness class, e.g. `promo`, `evergreen` 时效分类 |
+
+Deals the source site marks 待核实 (unverified) are excluded from this dataset. / 源站标记为“待核实”的条目不收录进本数据集。
+
+### news.json
+
+| Field | Type | Description |
+| --- | --- | --- |
+| `title` / `title_en` | string | Headline (zh / en) 标题（中/英） |
+| `tag` | string | Source media tag 来源媒体 |
+| `url` | string | Original article link 原文链接 |
+| `desc` | string | Summary 摘要 |
+| `slug` | string | Stable slug on aitujian.cn 站内唯一标识 |
+| `date` | string | Publication date (YYYY-MM-DD) 发布日期 |
+
+## Update mechanism / 更新机制
+
+The source sites refresh hourly. This repository syncs **once a day** via GitHub Actions ([`sync-dataset.yml`](.github/workflows/sync-dataset.yml)): it runs [`build_dataset.py`](build_dataset.py), which fetches the public source APIs (`aitujian.cn/api/tools`, `aispoils.com/api/deals`, `aitujian.cn/api/news` — programmatic use is explicitly allowed by the sites), keeps only whitelisted public fields, and commits only when the data actually changed. The commit message records the date and the record counts.
+
+源站每小时更新，本仓库通过 GitHub Actions **每日同步一次**（[`sync-dataset.yml`](.github/workflows/sync-dataset.yml)）：运行 [`build_dataset.py`](build_dataset.py) 拉取源站公开 API（源站明确允许程序化取用），只保留白名单公开字段，数据有变化才提交，提交信息里写明日期与条数。
+
+To rebuild locally / 本地重建（仅需 Python 3 标准库）:
+
+```bash
+python3 build_dataset.py
+```
 
 ## Usage / 用法
 
@@ -37,15 +100,15 @@ for tool in data["items"]:
     print(tool["name"], tool["url"])
 ```
 
-Every file has a `_meta` object with publisher, license, source page and sister sites.
+Or fetch directly without cloning / 不克隆直接拉取：
 
-每个文件都带 `_meta`，含发布方、许可、来源页与姊妹站。
+```bash
+curl -O https://raw.githubusercontent.com/viki476996451/ai-atlas-open-data/main/dataset/tools.json
+```
 
 ## Citation / 引用
 
-If you use this data in a project, article or research, please cite it. Copy one line:
-
-如果在项目、文章或研究中使用了这些数据，请引用。复制以下任一格式：
+If you use this data in a project, article or research, please cite it. Copy one line: 如果在项目、文章或研究中使用了这些数据，请引用。复制以下任一格式：
 
 **Plain text**
 ```
@@ -70,7 +133,7 @@ Linking back to [aitujian.cn](https://aitujian.cn/) when referencing the data is
 
 ## License / 许可
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — attribution required, commercial use OK.
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — attribution required, commercial use OK. See [LICENSE](LICENSE) for the full legal text.
 
 Individual tool/deal entries link to their own websites; those sites' terms apply to their products, not to this dataset.
 
@@ -80,4 +143,4 @@ Individual tool/deal entries link to their own websites; those sites' terms appl
 
 - Fields are a public subset: internal statistics (page views), submission sources and content hashes are stripped.
 - This is a data mirror for discoverability. The live, up-to-date directories are the four sites above.
-- Questions: open an issue.
+- Questions or data corrections: open an issue.
