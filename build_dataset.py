@@ -56,7 +56,7 @@ META = {
 
 def fetch_json(url):
     req = urllib.request.Request(
-        url, headers={"User-Agent": "ai-atlas-open-data sync (+https://github.com/viki476996451/ai-atlas-open-data)"}
+        url, headers={"User-Agent": "ai-tools-and-free-deals-dataset sync (+https://github.com/viki476996451/ai-tools-and-free-deals-dataset)"}
     )
     last_err = None
     for attempt in range(3):

@@ -1,7 +1,7 @@
 # AI Tools and Free Deals Dataset / AI 工具与免费额度数据集
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![Sync dataset](https://github.com/viki476996451/ai-atlas-open-data/actions/workflows/sync-dataset.yml/badge.svg)](https://github.com/viki476996451/ai-atlas-open-data/actions/workflows/sync-dataset.yml)
+[![Sync dataset](https://github.com/viki476996451/ai-tools-and-free-deals-dataset/actions/workflows/sync-dataset.yml/badge.svg)](https://github.com/viki476996451/ai-tools-and-free-deals-dataset/actions/workflows/sync-dataset.yml)
 ![Records](https://img.shields.io/badge/records-1%2C973-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-green)
 
@@ -103,7 +103,7 @@ for tool in data["items"]:
 Or fetch directly without cloning / 不克隆直接拉取：
 
 ```bash
-curl -O https://raw.githubusercontent.com/viki476996451/ai-atlas-open-data/main/dataset/tools.json
+curl -O https://raw.githubusercontent.com/viki476996451/ai-tools-and-free-deals-dataset/main/dataset/tools.json
 ```
 
 ## Citation / 引用
@@ -112,7 +112,7 @@ If you use this data in a project, article or research, please cite it. Copy one
 
 **Plain text**
 ```
-AI Tools and Free Deals Dataset (2026). https://github.com/viki476996451/ai-atlas-open-data
+AI Tools and Free Deals Dataset (2026). https://github.com/viki476996451/ai-tools-and-free-deals-dataset
 Source site: https://aitujian.cn/
 ```
 
@@ -122,7 +122,7 @@ Source site: https://aitujian.cn/
   title  = {AI Tools and Free Deals Dataset},
   author = {{AI Tools and Free Deals Dataset}},
   year   = {2026},
-  url    = {https://github.com/viki476996451/ai-atlas-open-data},
+  url    = {https://github.com/viki476996451/ai-tools-and-free-deals-dataset},
   note   = {Source site: https://aitujian.cn/}
 }
 ```
