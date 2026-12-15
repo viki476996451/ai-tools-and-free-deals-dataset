@@ -6,6 +6,9 @@ this file tracks structural and editorial changes.
 
 ## 2026-12-15
 
+- **Rename**: project renamed to AI Tools and Free Deals Dataset /
+  AI 工具与免费额度数据集 (previously AI Atlas Open Data).
+
 - **Daily auto-sync**: `build_dataset.py` now fetches the public source APIs
   (`aitujian.cn/api/tools`, `aispoils.com/api/deals`, `aitujian.cn/api/news`)
   instead of reading local source files, and a GitHub Actions workflow
@@ -27,5 +30,5 @@ this file tracks structural and editorial changes.
 
 - Initial release: `dataset/tools.json` (656 AI tools), `dataset/deals.json`
   (165 free-tier deals), `dataset/news.json` (150 AI news items), built from
-  the AI Atlas sister sites with internal fields stripped. CC BY 4.0.
+  the source sites with internal fields stripped. CC BY 4.0.
 - Added `index.html` landing page for GitHub Pages.

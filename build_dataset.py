@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the AI Atlas open datasets from the public source-site APIs.
+"""Build the AI Tools and Free Deals Dataset from the public source-site APIs.
 
 Sources (public JSON, programmatic use explicitly allowed by the sites):
   - tools: https://aitujian.cn/api/tools
@@ -41,13 +41,13 @@ KEEP = {
 }
 
 META = {
-    "publisher": "AI图鉴 / AI Atlas",
+    "publisher": "AI Tools and Free Deals Dataset",
     "website": "https://aitujian.cn/",
     "sister_sites": [
-        {"name": "AI图鉴", "url": "https://aitujian.cn/"},
-        {"name": "AI宝库", "url": "https://aigembox.com/"},
-        {"name": "AI免费资源", "url": "https://aispoils.com/"},
-        {"name": "AI免费大全", "url": "https://aifreehubs.com/"},
+        {"name": "AI tools directory", "url": "https://aitujian.cn/"},
+        {"name": "Curated AI toolbox", "url": "https://aigembox.com/"},
+        {"name": "Free AI quotas and deals", "url": "https://aispoils.com/"},
+        {"name": "Free AI tools collection", "url": "https://aifreehubs.com/"},
     ],
     "license": "CC BY 4.0",
     "note": "公开目录数据，源站每小时更新，本仓库每日自动同步。字段已脱敏，不含浏览统计与内部来源字段。",

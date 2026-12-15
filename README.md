@@ -1,13 +1,13 @@
-# AI Atlas Open Data / AI图鉴开放数据集
+# AI Tools and Free Deals Dataset / AI 工具与免费额度数据集
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Sync dataset](https://github.com/viki476996451/ai-atlas-open-data/actions/workflows/sync-dataset.yml/badge.svg)](https://github.com/viki476996451/ai-atlas-open-data/actions/workflows/sync-dataset.yml)
 ![Records](https://img.shields.io/badge/records-1%2C973-blue)
 ![Updated](https://img.shields.io/badge/updated-daily-green)
 
-Free, open datasets of AI tools, AI free-tier deals and AI news, published by [AI Atlas (AI图鉴)](https://aitujian.cn/). No sign-up, no API key, no paywall — use them however you like, just credit the source.
+AI Tools and Free Deals Dataset is a free, open dataset synced daily: 673 AI tools, 1,150 free-tier deals and 150 AI news items. CC BY 4.0. No sign-up, no API key, no paywall — use it however you like, just credit the source.
 
-由 [AI图鉴](https://aitujian.cn/) 发布的 AI 工具、免费额度、AI 资讯开放数据集。无需注册、无需密钥、无付费墙，可自由使用，只需标注来源。
+AI 工具与免费额度数据集是每日自动同步的开放数据集：673 个 AI 工具、1,150 条免费额度/优惠、150 条 AI 资讯。CC BY 4.0。无需注册、无需密钥、无付费墙，可自由使用，只需标注来源。
 
 ## Datasets / 数据集
 
@@ -21,18 +21,18 @@ Counts as of 2026-12-15; the repository syncs daily (see [Update mechanism](#upd
 | [`deals.json`](dataset/deals.json) | 1,150 | Free AI quotas & limited-time deals: title, detail, validity, eligibility, source | [aispoils.com](https://aispoils.com/) |
 | [`news.json`](dataset/news.json) | 150 | AI news headlines (zh/en), source tag, URL, date | [aitujian.cn/news.html](https://aitujian.cn/news.html) |
 
-The four sister sites / 四个姊妹站：
+The source sites / 来源站点：
 
-- [AI图鉴 · AI Atlas](https://aitujian.cn/) — AI tools + daily news directory
-- [AI宝库 · AI Gem Box](https://aigembox.com/) — curated AI toolbox
-- [AI免费资源 · AI Spoils](https://aispoils.com/) — free AI quotas & deals
-- [AI免费大全 · AI Free Hubs](https://aifreehubs.com/) — free tools collection
+- [aitujian.cn](https://aitujian.cn/) — AI tools directory and daily news
+- [aigembox.com](https://aigembox.com/) — curated AI toolbox
+- [aispoils.com](https://aispoils.com/) — free AI quotas and deals
+- [aifreehubs.com](https://aifreehubs.com/) — free tools collection
 
 ## Data dictionary / 数据字典
 
-Every file is `{"_meta": {...}, "items": [...]}`. `_meta` carries the publisher, license, source page/API, record count and sister sites. Fields that are empty on the source are omitted from that record.
+Every file is `{"_meta": {...}, "items": [...]}`. `_meta` carries the publisher, license, source page/API, record count and source sites. Fields that are empty on the source are omitted from that record.
 
-每个文件结构为 `{"_meta": {...}, "items": [...]}`，`_meta` 含发布方、许可、来源页/API、条数与姊妹站。源站为空的字段在该条记录中省略。
+每个文件结构为 `{"_meta": {...}, "items": [...]}`，`_meta` 含发布方、许可、来源页/API、条数与来源站点。源站为空的字段在该条记录中省略。
 
 ### tools.json
 
@@ -112,15 +112,15 @@ If you use this data in a project, article or research, please cite it. Copy one
 
 **Plain text**
 ```
-AI Atlas Open Data (2026). https://github.com/viki476996451/ai-atlas-open-data
+AI Tools and Free Deals Dataset (2026). https://github.com/viki476996451/ai-atlas-open-data
 Source site: https://aitujian.cn/
 ```
 
 **BibTeX**
 ```bibtex
-@misc{aiatlas2026,
-  title  = {AI Atlas Open Data: AI Tools, Deals and News Datasets},
-  author = {{AI Atlas}},
+@misc{aitoolsdeals2026,
+  title  = {AI Tools and Free Deals Dataset},
+  author = {{AI Tools and Free Deals Dataset}},
   year   = {2026},
   url    = {https://github.com/viki476996451/ai-atlas-open-data},
   note   = {Source site: https://aitujian.cn/}
