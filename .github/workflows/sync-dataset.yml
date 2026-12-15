@@ -1,0 +1,54 @@
+name: Sync dataset
+
+# Daily sync from the public source-site APIs. Also runs when the sync
+# script or this workflow changes, so changes are verified immediately.
+on:
+  schedule:
+    - cron: "17 18 * * *" # 02:17 Asia/Shanghai
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - build_dataset.py
+      - .github/workflows/sync-dataset.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-dataset
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build datasets from public source APIs
+        run: python3 build_dataset.py
+
+      - name: Commit if data changed
+        run: |
+          if git diff --quiet -- dataset/; then
+            echo "No data changes; nothing to commit."
+            exit 0
+          fi
+          counts=$(python3 - <<'PY'
+          import json
+          parts = []
+          for key in ("tools", "deals", "news"):
+              with open(f"dataset/{key}.json", encoding="utf-8") as f:
+                  parts.append(f"{key} {json.load(f)['_meta']['count']}")
+          print(", ".join(parts))
+          PY
+          )
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dataset/
+          git commit -m "data: sync $(TZ=Asia/Shanghai date +%F) (${counts})"
+          git push
