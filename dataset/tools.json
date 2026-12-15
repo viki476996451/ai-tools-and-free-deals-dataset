@@ -21,10 +21,11 @@
       }
     ],
     "license": "CC BY 4.0",
-    "note": "公开目录数据，每小时自动更新。字段已脱敏，不含浏览统计与内部来源字段。",
+    "note": "公开目录数据，源站每小时更新，本仓库每日自动同步。字段已脱敏，不含浏览统计与内部来源字段。",
     "dataset": "tools",
-    "count": 656,
-    "source_page": "https://aitujian.cn/"
+    "count": 673,
+    "source_page": "https://aitujian.cn/",
+    "source_api": "https://aitujian.cn/api/tools"
   },
   "items": [
     {
@@ -1466,6 +1467,71 @@
       "slug": "getdroid-app-82de"
     },
     {
+      "name": "OfflaneAI",
+      "category": "ai-image",
+      "desc": "OfflaneAI：图像生成方向的 AI 工具，Hacker News 新品（热度 26）。",
+      "desc_en": "Transcribe audio and video, remove backgrounds and objects, text to speech, upscale, compress and convert images, OCR, video to GIF, QR codes — free AI tools that run on your device. No uploads, no si",
+      "tags": [
+        "图像"
+      ],
+      "url": "https://offlaneai.com/",
+      "pricing": "freemium",
+      "region": "global",
+      "slug": "offlaneai-com-269f"
+    },
+    {
+      "name": "cosprite",
+      "category": "ai-image",
+      "desc": "cosprite：图像生成方向的 AI 工具，GitHub 新库（114 star）。",
+      "desc_en": "cosprite is a free, open-source pixel art editor where Claude Code, Codex or Gemini CLI draw and animate your game sprites, and you review and edit them. Skills built in, runs locally.",
+      "tags": [
+        "图像"
+      ],
+      "url": "https://cosprites.openviewport.com/",
+      "pricing": "freemium",
+      "region": "global",
+      "slug": "cosprites-openviewport-com-2ec0"
+    },
+    {
+      "name": "Codila",
+      "category": "ai-image",
+      "desc": "Codila：图像生成方向的 AI 工具，GitHub 新库（274 star）。",
+      "desc_en": "189 free uncensored AI models for any computer or phone, best benchmarks first. Pick your device, see what runs on it, copy one command to start.",
+      "tags": [
+        "图像"
+      ],
+      "url": "https://0xcodila.com/uncensored-ai/",
+      "pricing": "freemium",
+      "region": "global",
+      "slug": "0xcodila-com-163f"
+    },
+    {
+      "name": "AI Era",
+      "category": "ai-image",
+      "desc": "AI Era：图像生成方向的 AI 工具，Hacker News 新品（热度 26）。",
+      "desc_en": "An open timeline of how artificial intelligence developed since 1700 and what it changed, field by field. Every event cites its sources.",
+      "tags": [
+        "图像"
+      ],
+      "url": "https://eraofai.org/",
+      "pricing": "freemium",
+      "region": "global",
+      "slug": "eraofai-org-dac6"
+    },
+    {
+      "name": "诺达画板 (Noda)",
+      "category": "ai-image",
+      "desc": "专为 macOS 26+ Apple Silicon 打造的纯 Swift 原生无限白板：Excalidraw 手绘质感 × Draw.io 精准架构，内置思维导图、可编辑表格、本地画廊、拼音全文秒搜与 AI Skills。免费开源，已通过 Apple 公证。",
+      "desc_en": "A pure Swift raw infinity whiteboard for MacOS 26+ Apple Silicon: Excalidraw hand-painting x Draw.io precision structure with internal mind maps, editable tables, local gallery, full-text spell searches and AI Skills. Free open source, notarized through Apple.",
+      "tags": [
+        "图像"
+      ],
+      "url": "https://woodui.com/noda/",
+      "pricing": "freemium",
+      "region": "global",
+      "slug": "woodui-com-7f60"
+    },
+    {
       "name": "Kling AI Video",
       "category": "ai-video",
       "desc": "Kling AI Video 是独立第三方 AI 视频与图像创意工作台，并非可灵或快手官方网站，支持文生视频、图生视频、动作控制、图像编辑、语音和数字人工具。",
@@ -2272,6 +2338,19 @@
       "slug": "scenemixer-cn-7960"
     },
     {
+      "name": "video-to-markdown",
+      "category": "ai-video",
+      "desc": "video-to-markdown：视频生成方向的 AI 工具，GitHub 新库（185 star）。",
+      "desc_en": "AREC (Agent Recording) is an open Markdown file format that lets AI agents read a screen recording: intent, key moments, diagnostics and transcript.",
+      "tags": [
+        "视频"
+      ],
+      "url": "https://arecformat.org/",
+      "pricing": "freemium",
+      "region": "global",
+      "slug": "arecformat-org-8df3"
+    },
+    {
       "name": "Kimi PPT助手",
       "name_en": "Kimi",
       "category": "ai-office",
@@ -2940,6 +3019,32 @@
       "slug": "excelcraft-app-331e"
     },
     {
+      "name": "MR Note (MR Office)",
+      "category": "ai-office",
+      "desc": "MR Note (MR Office)：办公效率方向的 AI 工具，GitHub 新库（130 star）。",
+      "desc_en": "MR Note (MRNote, formerly MR Office) is the AI notebook and open-source editor closest to Microsoft Office: open, edit and export .docx, .xlsx, .pptx and PDF in your browser with their formatting kept",
+      "tags": [
+        "办公"
+      ],
+      "url": "https://mr-note.com/",
+      "pricing": "freemium",
+      "region": "global",
+      "slug": "mr-note-com-3dc8"
+    },
+    {
+      "name": "Substack",
+      "category": "ai-office",
+      "desc": "Substack：办公效率方向的 AI 工具，GitHub 新库（135 star）。",
+      "desc_en": "Cloud & AI Tech Executive @Microsoft x-Google • TED Speaker • Best Selling Author • Keynote Speaker • Board Member • Technical Storyteller. Click to read Cloud Girl, a Substack publication with tens o",
+      "tags": [
+        "办公"
+      ],
+      "url": "https://priyankavergadia.substack.com/",
+      "pricing": "freemium",
+      "region": "global",
+      "slug": "priyankavergadia-substack-com-eef4"
+    },
+    {
       "name": "ChatGPT",
       "category": "ai-chat",
       "desc": "OpenAI 推出的AI聊天机器人",
@@ -3498,6 +3603,32 @@
       "pricing": "freemium",
       "region": "global",
       "slug": "seira-bot-12c1"
+    },
+    {
+      "name": "opsh",
+      "category": "ai-chat",
+      "desc": "opsh：对话助手方向的 AI 工具，Hacker News 新品（热度 25）。",
+      "desc_en": "A terminal AI assistant for Linux servers. Describe a task, choose the hosts it may touch, review the plan, and watch it run over SSH.",
+      "tags": [
+        "聊天"
+      ],
+      "url": "https://opsh.dev/",
+      "pricing": "freemium",
+      "region": "global",
+      "slug": "opsh-dev-f05b"
+    },
+    {
+      "name": "BIMproxy",
+      "category": "ai-chat",
+      "desc": "BIMproxy：对话助手方向的 AI 工具，GitHub 新库（95 star）。",
+      "desc_en": "Open source Revit MCP server: your AI assistant reads, models and documents your BIM model. Free on Windows, no telemetry, data anonymized before the AI.",
+      "tags": [
+        "聊天"
+      ],
+      "url": "https://bimproxy.com/",
+      "pricing": "freemium",
+      "region": "global",
+      "slug": "bimproxy-com-e653"
     },
     {
       "name": "TraeWork",
@@ -4880,6 +5011,58 @@
       "slug": "tzheng-dev-5974"
     },
     {
+      "name": "Frostbyte",
+      "category": "ai-coding",
+      "desc": "Frostbyte：编程开发方向的 AI 工具，Hacker News 新品（热度 26）。",
+      "desc_en": "The project tracker for software built with agents. Turn ideas, bugs and user requests into planned releases for you and Claude Code, Codex or Cursor.",
+      "tags": [
+        "编程"
+      ],
+      "url": "https://getfrostbyte.dev/",
+      "pricing": "freemium",
+      "region": "global",
+      "slug": "getfrostbyte-dev-cb1b"
+    },
+    {
+      "name": "Plinth",
+      "category": "ai-coding",
+      "desc": "Plinth 是 Windows 和 Linux 上的开源本地大模型桌面应用与命令行：下载前检查硬件适配，用图形界面或脚本运行模型，并提供固定本机 API 127.0.0.1:17870/v1",
+      "desc_en": "Plinth is the open source local LLM desktop application for Windows and Linux and command line: Check hardware for pre-down, run models using a graphical interface or script, and provide a fixed host API 127.0.0.1:17870/v1",
+      "tags": [
+        "编程"
+      ],
+      "url": "https://plinth.sc117.org/",
+      "pricing": "freemium",
+      "region": "global",
+      "slug": "plinth-sc117-org-85a6"
+    },
+    {
+      "name": "Clipy",
+      "category": "ai-coding",
+      "desc": "Clipy：编程开发方向的 AI 工具，GitHub 新库（202 star）。",
+      "desc_en": "Clipy is a free tool that lets AI agents watch videos. Claude Code, Codex, Cursor, ChatGPT, Claude and Gemini get the transcript, key moments and frames.",
+      "tags": [
+        "编程"
+      ],
+      "url": "https://clipy.online/ai-watch-videos",
+      "pricing": "freemium",
+      "region": "global",
+      "slug": "clipy-online-f492"
+    },
+    {
+      "name": "Taskdesk",
+      "category": "ai-coding",
+      "desc": "Taskdesk：编程开发方向的 AI 工具，GitHub 新库（142 star）。",
+      "desc_en": "Open-source app that runs Claude Code, Codex and other agents on your own server. They work until done and ask you only for real decisions.",
+      "tags": [
+        "编程"
+      ],
+      "url": "https://taskdesk.dev/",
+      "pricing": "freemium",
+      "region": "global",
+      "slug": "taskdesk-dev-f860"
+    },
+    {
       "name": "秒悟Meoo",
       "name_en": "Meoo",
       "category": "ai-dev",
@@ -5394,6 +5577,19 @@
       "pricing": "paid",
       "region": "global",
       "slug": "seedrouter-ai-9178"
+    },
+    {
+      "name": "Mirabase",
+      "category": "ai-dev",
+      "desc": "Mirabase：开发平台方向的 AI 工具，GitHub 新库（117 star）。",
+      "desc_en": "Mirabase is context infrastructure for AI agents: one API and MCP server for versioned files, the knowledge extracted from them, and long-term memory.",
+      "tags": [
+        "开发平台"
+      ],
+      "url": "https://mirabase.io/",
+      "pricing": "freemium",
+      "region": "global",
+      "slug": "mirabase-io-77b7"
     },
     {
       "name": "Figma AI",
@@ -8107,6 +8303,19 @@
       "slug": "sthiti-embedding-in-ca99"
     },
     {
+      "name": "D20 Bench",
+      "category": "ai-model",
+      "desc": "D20 Bench：模型方向的 AI 工具，Hacker News 新品（热度 26）。",
+      "desc_en": "Compare LLMs running a real RPG game master engine and fantasy adventures across storytelling, combat, spellcasting, 5E rules, and knowing when to say no.",
+      "tags": [
+        "训练模型"
+      ],
+      "url": "https://d20bench.com/",
+      "pricing": "freemium",
+      "region": "global",
+      "slug": "d20bench-com-a11a"
+    },
+    {
       "name": "MagicArena",
       "category": "ai-bench",
       "desc": "字节推出的视觉生成模型对战平台",
@@ -9354,6 +9563,19 @@
       "pricing": "freemium",
       "region": "global",
       "slug": "dev-knestlms-com-aa0f"
+    },
+    {
+      "name": "Operator Logs",
+      "category": "ai-side",
+      "desc": "Operator Logs：效率方向的 AI 工具，GitHub 新库（107 star）。",
+      "desc_en": "A public log by Vikram Kandoriya on thinking, building and operating across AI, product, business and systems. Current project: Operator Clipper.",
+      "tags": [
+        "副业"
+      ],
+      "url": "https://theoperatorlogs.com/",
+      "pricing": "freemium",
+      "region": "global",
+      "slug": "theoperatorlogs-com-637c"
     }
   ]
 }
