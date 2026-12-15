@@ -1,22 +1,22 @@
 {
   "_meta": {
-    "publisher": "AI图鉴 / AI Atlas",
+    "publisher": "AI Tools and Free Deals Dataset",
     "website": "https://aitujian.cn/",
     "sister_sites": [
       {
-        "name": "AI图鉴",
+        "name": "AI tools directory",
         "url": "https://aitujian.cn/"
       },
       {
-        "name": "AI宝库",
+        "name": "Curated AI toolbox",
         "url": "https://aigembox.com/"
       },
       {
-        "name": "AI免费资源",
+        "name": "Free AI quotas and deals",
         "url": "https://aispoils.com/"
       },
       {
-        "name": "AI免费大全",
+        "name": "Free AI tools collection",
         "url": "https://aifreehubs.com/"
       }
     ],
