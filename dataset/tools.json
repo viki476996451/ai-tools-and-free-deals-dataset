@@ -23,7 +23,7 @@
     "license": "CC BY 4.0",
     "note": "公开目录数据，源站每小时更新，本仓库每日自动同步。字段已脱敏，不含浏览统计与内部来源字段。",
     "dataset": "tools",
-    "count": 673,
+    "count": 674,
     "source_page": "https://aitujian.cn/",
     "source_api": "https://aitujian.cn/api/tools"
   },
@@ -8314,6 +8314,19 @@
       "pricing": "freemium",
       "region": "global",
       "slug": "d20bench-com-a11a"
+    },
+    {
+      "name": "multimodels-python-script",
+      "category": "ai-model",
+      "desc": "multimodels-python-script：模型方向的 AI 工具，GitHub 新库（82 star）。",
+      "desc_en": "AblitModels is a unified AI API platform that gives developers access to multiple AI models through one API.",
+      "tags": [
+        "训练模型"
+      ],
+      "url": "https://ablitmodels.com/",
+      "pricing": "freemium",
+      "region": "global",
+      "slug": "ablitmodels-com-70f2"
     },
     {
       "name": "MagicArena",
