@@ -23,12 +23,24 @@
     "license": "CC BY 4.0",
     "note": "公开目录数据，源站每小时更新，本仓库每日自动同步。字段已脱敏，不含浏览统计与内部来源字段。",
     "dataset": "deals",
-    "count": 1166,
+    "count": 1169,
     "source_page": "https://aispoils.com/",
     "source_api": "https://aispoils.com/api/deals",
-    "source_updated": "2026-12-17"
+    "source_updated": "2026-12-18"
   },
   "items": [
+    {
+      "id": "x-38c59b5d-1",
+      "name": "Claude",
+      "type": "api",
+      "title": "Claude 免费 API 额度",
+      "detail": "Claude（免费 API 额度）：Team 计划每月额度上限 500 美元，根据席位数计算。门槛：限美区。规则以官方页面为准，随时可能调整。",
+      "url": "https://platform.claude.com/docs/zh-CN/about-claude/api-credits-for-subscribers",
+      "valid": "长期有效",
+      "source": "搜索·额度/会员/订阅专项（中）",
+      "added": "2026-12-18",
+      "timeliness": "evergreen"
+    },
     {
       "id": "x-4f6dae4c-1",
       "name": "Plugsky",
@@ -98,6 +110,30 @@
       "url": "https://fikraapi.co.ke/free-deepseek-api",
       "valid": "长期有效",
       "source": "搜索·额度/会员/订阅专项（英）",
+      "added": "2026-12-17",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-bb59360d",
+      "name": "Claude Max",
+      "type": "api",
+      "title": "Claude Max 免费 API 额度",
+      "detail": "Claude Max（免费 API 额度）：新用户每月最高500美元API额度，Max 20x为200美元。门槛：仅新用户。规则以官方页面为准，随时可能调整。",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1x0hlbp/claude_max_and_team_free_api_credits_how_to_claim/?tl=zh-hans",
+      "valid": "长期有效",
+      "source": "搜索·额度/会员/订阅专项（中）",
+      "added": "2026-12-17",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-6072c7c5",
+      "name": "A2Agent",
+      "type": "api",
+      "title": "A2Agent：注册送 $2 免费额度，DeepSeek V4.1 Flash 等 23 个模型可用",
+      "detail": "A2Agent：注册送 $2 免费额度，DeepSeek V4.1 Flash 等 23 个模型可用 额度：注册送 2 美元 海外 · 中转站。",
+      "url": "https://hao.bx9y.com.cn/tokens/deal_1797493702821_d9ccrd.html",
+      "valid": "长期有效",
+      "source": "Token 白嫖通告（中文福利集合站·带人工核验）",
       "added": "2026-12-17",
       "timeliness": "evergreen"
     },
