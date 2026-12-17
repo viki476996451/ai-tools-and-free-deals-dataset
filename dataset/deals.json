@@ -23,12 +23,84 @@
     "license": "CC BY 4.0",
     "note": "公开目录数据，源站每小时更新，本仓库每日自动同步。字段已脱敏，不含浏览统计与内部来源字段。",
     "dataset": "deals",
-    "count": 1160,
+    "count": 1166,
     "source_page": "https://aispoils.com/",
     "source_api": "https://aispoils.com/api/deals",
-    "source_updated": "2026-12-16"
+    "source_updated": "2026-12-17"
   },
   "items": [
+    {
+      "id": "x-4f6dae4c-1",
+      "name": "Plugsky",
+      "type": "api",
+      "title": "Plugsky 免费 API 额度",
+      "detail": "Plugsky（免费 API 额度）：新用户注册送 100 请求和 50,000 tokens，无需绑卡。门槛：仅新用户。规则以官方页面为准，随时可能调整。",
+      "url": "https://plugsky.com/free-api-key",
+      "valid": "长期有效",
+      "source": "搜索·额度/会员/订阅专项（英）",
+      "added": "2026-12-17",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-f5e325d7-1",
+      "name": "ScraperAPI",
+      "type": "api",
+      "title": "ScraperAPI 免费 API 额度",
+      "detail": "ScraperAPI（免费 API 额度）：新用户注册送 5 美元额度，无需绑卡。门槛：仅新用户。规则以官方页面为准，随时可能调整。",
+      "url": "https://cloudcredits.io/providers/scraperapi/programs/scraperapi-free-plan-and-trial",
+      "valid": "长期有效",
+      "source": "搜索·额度/会员/订阅专项（英）",
+      "added": "2026-12-17",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-d95fd0fc",
+      "name": "Linux.do",
+      "type": "vps",
+      "title": "我又没抢到 DMIT 服务器，写了个小工具",
+      "detail": "社区帖：本帖使用社区公益推广，符合推广要求。我申明并遵循社区要求的以下内容： 我的项目是免费使用的，无收费（变相收费、赞助）部分： 是 我的帖子已经打上 公益推广 标签： 是 我的项目属于个人项目，与公司或商业机构无关： 是 我的项目不存在QQ、TG等群组引流： 是 我的项目不存在非运营必要的网站引流： 是 我的项目不存在为他人推广、AFF： 是 我的项目无关联的商业项目： 是 我的站点如有登录，须接入 LINUX DO Connect： 是（本站没有登录功能，无需注册即可使用） 我帖子内的项目介绍，AI生成、润色内容部分已截图发出： 是 以上选择我承诺是永久有效的，接受社区和佬友监督： 是 以下为项目介绍正文内容，AI生成、润色内容已使用截图方式发出 VPS Radar 监控 DMIT 上架，可以监听指定套餐，也可以",
+      "url": "https://linux.do/t/topic/3375497",
+      "valid": "长期有效",
+      "source": "Linux.do 最新帖（Discourse）",
+      "added": "2026-12-17",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-fc834546",
+      "name": "Linux.do",
+      "type": "app",
+      "title": "免费送Muse 1B词元x42",
+      "detail": "社区帖：免费送Muse 1B词元x42 先到先得，回复邀请码 缺几次 最多5 可能失败！ 列如：ABBCCC 5 成品号先到先得 1、 邮箱： gailrodgersf4203@outlook.com 密码： Muse#21!YBudoW 2FA密钥： OHJUQZBEI3WX6UZ3 2FA取码网址： 2FA 动态验证码在线生成器 · 星选官方工具 (xingxuan.si) 成品号换绑教程： Muse 换绑自己邮箱完整图文教程（4步搞定） 2、 邮箱：0ds727u5z7@kmapr1ne.musecode.email 邮箱接码： https://domain.small5.co/code?email=0ds727u5z7%40kmapr1ne.musecode.email 邮箱账户----验证码接收网址 (网址是",
+      "url": "https://linux.do/t/topic/3375463",
+      "valid": "长期有效",
+      "source": "Linux.do 最新帖（Discourse）",
+      "added": "2026-12-17",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-46b1c5dd",
+      "name": "AIHOT",
+      "type": "api",
+      "title": "AIHOT 免费 API 额度",
+      "detail": "AIHOT（免费 API 额度）：Rime 每月50美元语音模型额度，Drex 每月5美元模型调用额度，LiveKit 每月2.50美元模型推理额度，蚂蚁百灵每月10元抵扣券，ElevenLabs 免费档每月1万积分。门槛：仅新用户。规则以官方页面为准，随时可能调整。",
+      "url": "https://aihot.news/free-tokens",
+      "valid": "长期有效",
+      "source": "搜索·额度/会员/订阅专项（中）",
+      "added": "2026-12-17",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-37b6537f",
+      "name": "Fikraapi",
+      "type": "api",
+      "title": "Fikraapi 免费 API 额度",
+      "detail": "Fikraapi（免费 API 额度）：新用户注册送 200 请求和 2M tokens，每日每台机器，无需绑卡和账户。门槛：仅新用户。规则以官方页面为准，随时可能调整。",
+      "url": "https://fikraapi.co.ke/free-deepseek-api",
+      "valid": "长期有效",
+      "source": "搜索·额度/会员/订阅专项（英）",
+      "added": "2026-12-17",
+      "timeliness": "evergreen"
+    },
     {
       "id": "x-384e4906",
       "name": "Linux.do",
@@ -552,7 +624,7 @@
       "title": "天翼云电脑，手机号免费领1个月 4C8G 50M 120G 标准版AI云电脑，2500万tokens",
       "detail": "社区帖：天翼云电脑免费领1个月 4C8G 50M 120G 标准版AI云电脑，2500万tokens 活动时间 2026年12月2日10:00至12月30日24:00 在微信小程序 天翼AI云电脑 手机号登陆（用账号密码登录，领不了，提示要实名领取），首页活动领取。 账号没有云电脑才有1个月云电脑和2500万tokens。下载天翼云电脑软件使用，只想用tokens,也可以 网页登陆 ，在token中心-更多模型服务-API管理，生成key使用。 另外，天翼云手机-每日试用，每日可以试用5小时标准版云手机：4C8G 50M 64G。不知道什么时候结束，可以拼多多做活动领券用。 1 post - 1 participant Read full topic",
       "url": "https://linux.do/t/topic/3343495",
-      "valid": "剩 14 天",
+      "valid": "剩 13 天",
       "source": "Linux.do 最新帖（Discourse）",
       "added": "2026-12-11",
       "timeliness": "evergreen"
@@ -4392,7 +4464,7 @@
       "title": "Gladia",
       "detail": "Gladia 语音与音频 AI 基础设施平台，新用户注册即送 50 欧元免费额度（有效期 1 年） 额度：50 欧元 EUR Credits (1年有效)（2026-10-26 审核核验）",
       "url": "https://freetokens.info/platform/gladia/",
-      "valid": "剩 314 天",
+      "valid": "剩 313 天",
       "source": "FreeToken 情报局（免费 Token 额度汇总）",
       "added": "2026-11-12",
       "timeliness": "evergreen"
@@ -4404,7 +4476,7 @@
       "title": "免费领 2 个 CF Pro 计划二级域名（1 年有效期 · 注册即用无需审核 · nic.076666.xyz）",
       "detail": "免费领 2 个 CF Pro 计划二级域名（1 年有效期 · 注册即用无需审核 · nic.076666.xyz） 额度：每个账号可领 2 个 hostnames.io CF Pro 计划二级域名，有效期 1 年（到 2027-07-12 前可用），注册即用、无需审核。面板放开 CNAME / A / TXT / NS / MX / AAAA / URL 记录类型；因系统 bug（老用户过期域名记录删不掉），域名记录额度调整为每月 4 个 国内直连 · 社区转发。",
       "url": "https://hao.bx9y.com.cn/tokens/bp-nic-076666-cf-pro-subdomain.html",
-      "valid": "剩 208 天",
+      "valid": "剩 207 天",
       "source": "Token 白嫖通告（中文福利集合站·带人工核验）",
       "added": "2026-11-12",
       "timeliness": "evergreen"
@@ -12732,7 +12804,7 @@
       "title": "教师认证免费领 3 个月 WPS AI 体验卡（截至 2027-12-31）",
       "detail": "完成教师身份认证的 WPS 用户，在活动期内可免费领取 3 个月 WPS AI 体验卡，覆盖 AI 写作、PPT 生成、文档总结等能力。认证路径：WPS App 内搜索「教师认证」，或支付宝搜索「我的WPS会员」→「教师认证」。活动持续至 2027-12-31，同一用户（同账号/同支付宝/同手机号视为同一用户）限领一次。",
       "url": "https://www.wps.cn/",
-      "valid": "剩 380 天",
+      "valid": "剩 379 天",
       "source": "WPS 官方",
       "added": "2026-10-17",
       "timeliness": "evergreen"
@@ -12768,7 +12840,7 @@
       "title": "腾讯混元新人免费体验包（每模型可领，截至 2026-12-31）",
       "detail": "腾讯云 TokenHub / 混元大模型对新用户开放免费体验：每个模型可分别领取免费额度（如混元生图、混元对话等），适合先零成本试用再决定采购。活动截至 2026-12-31，过期后免费额度清零，请以腾讯云官方活动页为准。",
       "url": "https://cloud.tencent.com/product/hunyuan",
-      "valid": "剩 15 天",
+      "valid": "剩 14 天",
       "source": "腾讯云官网",
       "added": "2026-10-16",
       "timeliness": "promo"
