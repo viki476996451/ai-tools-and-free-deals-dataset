@@ -23,12 +23,36 @@
     "license": "CC BY 4.0",
     "note": "公开目录数据，源站每小时更新，本仓库每日自动同步。字段已脱敏，不含浏览统计与内部来源字段。",
     "dataset": "deals",
-    "count": 1194,
+    "count": 1202,
     "source_page": "https://aispoils.com/",
     "source_api": "https://aispoils.com/api/deals",
-    "source_updated": "2026-12-22"
+    "source_updated": "2026-12-23"
   },
   "items": [
+    {
+      "id": "x-a2d39ee9-3",
+      "name": "Anthropic",
+      "type": "api",
+      "title": "Anthropic 免费 API 额度",
+      "detail": "Anthropic（免费 API 额度）：每月提供200美元的免费API额度。门槛：仅新用户。规则以官方页面为准，随时可能调整。",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1x20kdf/200_free_api_credits_every_month_from_anthropic/?tl=zh-hans",
+      "valid": "长期有效",
+      "source": "搜索·额度/会员/订阅专项（中）",
+      "added": "2026-12-23",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-1f6f0a59",
+      "name": "CLōD",
+      "type": "api",
+      "title": "CLōD 免费 API 额度",
+      "detail": "CLōD（免费 API 额度）：新用户注册免费使用 50 tokens，无需绑卡。门槛：仅新用户。规则以官方页面为准，随时可能调整。",
+      "url": "https://clod.io/free-cheap-ai",
+      "valid": "长期有效",
+      "source": "搜索·额度/会员/订阅专项（英）",
+      "added": "2026-12-23",
+      "timeliness": "evergreen"
+    },
     {
       "id": "x-c1b2ebf3",
       "name": "阿里云百炼平台",
@@ -38,6 +62,78 @@
       "url": "https://gogoingai.top/free-tier/",
       "valid": "长期有效",
       "source": "搜索·额度专项 2（中·近一月）",
+      "added": "2026-12-22",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-2817e509",
+      "name": "Vaaya",
+      "type": "api",
+      "title": "Vaaya 免费 API 额度",
+      "detail": "Vaaya（免费 API 额度）：新用户注册送 30 请求和 200,000 tokens，无需绑卡。门槛：仅新用户。规则以官方页面为准，随时可能调整。",
+      "url": "https://free-llm.com/provider/vaaya",
+      "valid": "长期有效",
+      "source": "Free-LLM",
+      "added": "2026-12-22",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "inpherio-inpherio",
+      "name": "Inpherio",
+      "type": "api",
+      "title": "Inpherio 免费 API 额度",
+      "detail": "Inpherio（免费 API 额度）：提供免费使用额度，注册即可使用。具体额度与规则以官方页面为准，随时可能调整。",
+      "url": "https://free-llm.com/provider/inpherio",
+      "valid": "长期有效",
+      "source": "Free-LLM",
+      "added": "2026-12-22",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "hanzo-ai-hanzo-ai",
+      "name": "Hanzo AI",
+      "type": "api",
+      "title": "Hanzo AI 免费 API 额度",
+      "detail": "Hanzo AI（免费 API 额度）：有免费档；注册即可使用。具体额度与规则以官方页面为准，随时可能调整。",
+      "url": "https://free-llm.com/provider/hanzo",
+      "valid": "长期有效",
+      "source": "Free-LLM",
+      "added": "2026-12-22",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-abd467ae-7",
+      "name": "OpenRouter",
+      "type": "api",
+      "title": "OpenRouter 免费 API 额度",
+      "detail": "OpenRouter（免费 API 额度）：新用户注册送 5 美元额度，无需绑卡。门槛：仅新用户。规则以官方页面为准，随时可能调整。",
+      "url": "https://www.freee.co.jp/login/accounting/?msockid=1fbd89bbdbb86a710e29918cdac26b8f",
+      "valid": "长期有效",
+      "source": "搜索引擎·英文福利（周窗）",
+      "added": "2026-12-22",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-6251448f",
+      "name": "Linux.do",
+      "type": "app",
+      "title": "柏林爱乐 2026 圣诞活动：Digital Concert Hall 限时赠送 7 天访问权限，新用户可叠加至 14 天",
+      "detail": "社区帖：今天试了下柏林爱乐 Digital Concert Hall 的圣诞活动，我新开了个账户发现常规新用户试用与圣诞活动可以叠加使用，共 7 + 7 天，无需绑卡，也不会自动续费。 如何领取 通过 常规免费试用页面 注册新账户。注册完成后自动获得 7 天完整访问权限，费用为 €0，不要求提供信用卡信息。 打开 圣诞活动兑换入口 ，兑换活动代码 DCH7JOY 。也可以前往 兑换页面 手动输入。 返回账户页面查看访问权限的到期日期。 注意事项 圣诞码的最晚兑换时间是 2026 年 12 月 26 日 ，已经激活的观看权益不会在 26 日提前结束。常规新用户试用不受这次活动日期限制。 免费期结束后不会自动转为付费订阅。目前官网的常规月费为 €16.90，是否继续订阅可以看完再决定。以上领取方式和截图情况是我在新账户上的",
+      "url": "https://linux.do/t/topic/3407923",
+      "valid": "剩 4 天",
+      "source": "Linux.do 最新帖（Discourse）",
+      "added": "2026-12-22",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-250b5c60",
+      "name": "Cue（Manus）",
+      "type": "app",
+      "title": "Cue：目前不用海外手机号验证，邀请码兑 1 次免费用量重置，可代打电话的个人 AI Agent",
+      "detail": "Cue：目前不用海外手机号验证，邀请码兑 1 次免费用量重置，可代打电话的个人 AI Agent 额度：1 次免费用量重置（邀请码兑换） 海外 · 社区转发。",
+      "url": "https://hao.bx9y.com.cn/tokens/deal_1797935385236_9z3s41.html",
+      "valid": "长期有效",
+      "source": "Token 白嫖通告（中文福利集合站·带人工核验）",
       "added": "2026-12-22",
       "timeliness": "evergreen"
     },
