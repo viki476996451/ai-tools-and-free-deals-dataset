@@ -23,12 +23,24 @@
     "license": "CC BY 4.0",
     "note": "公开目录数据，源站每小时更新，本仓库每日自动同步。字段已脱敏，不含浏览统计与内部来源字段。",
     "dataset": "deals",
-    "count": 1241,
+    "count": 1246,
     "source_page": "https://aispoils.com/",
     "source_api": "https://aispoils.com/api/deals",
-    "source_updated": "2026-12-26"
+    "source_updated": "2026-12-27"
   },
   "items": [
+    {
+      "id": "freeinference-harvard-seas-freeinference-harvard",
+      "name": "FreeInference (Harvard SEAS)",
+      "type": "api",
+      "title": "FreeInference (Harvard SEAS) 免费 API 额度",
+      "detail": "FreeInference (Harvard SEAS)（免费 API 额度）：提供免费使用额度，注册即可使用。具体额度与规则以官方页面为准，随时可能调整。",
+      "url": "https://freeinference.org",
+      "valid": "长期有效",
+      "source": "awesome-free-ai-coding",
+      "added": "2026-12-27",
+      "timeliness": "evergreen"
+    },
     {
       "id": "x-6782ca33",
       "name": "WorkBuddy",
@@ -50,6 +62,66 @@
       "url": "https://shmulc.substack.com/p/4-free-llm-apis-in-2026-which-fits",
       "valid": "长期有效",
       "source": "搜索引擎·当日新福利（中英）",
+      "added": "2026-12-26",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-c6e124d0",
+      "name": "Linux.do",
+      "type": "chat",
+      "title": "免费一个月ChatGPT Business",
+      "detail": "社区帖：免费一个月 ChatGPT Business 标准席位首月 25 美元直接归零 错过 Team 试用的这次别再错过 个人刚刚成功薅到了，各位佬可以去试试 支付卡：bybit格鲁吉亚卡 IP：美国节点开全局 浏览器开无痕 链接： ChatGPT 5 posts - 4 participants Read full topic",
+      "url": "https://linux.do/t/topic/3432529",
+      "valid": "限时有效",
+      "source": "Linux.do 最新帖（Discourse）",
+      "added": "2026-12-26",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-92525cda",
+      "name": "Linux.do",
+      "type": "app",
+      "title": "grok bot 羊毛邀请",
+      "detail": "社区帖：https://grok.com/refer/bot?code=52S7QJ95PD5A 可以领半个月的 grok bot，并获得 25 刀额度 5 posts - 4 participants Read full topic",
+      "url": "https://linux.do/t/topic/3433328",
+      "valid": "长期有效",
+      "source": "Linux.do 最新帖（Discourse）",
+      "added": "2026-12-26",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "vocal-remover-free-in-browser-separation-vocal-r",
+      "name": "Vocal Remover Free In-Browser Separation",
+      "type": "app",
+      "title": "Vocal Remover Free In-Browser Separation",
+      "detail": "Vocal Remover Free In-Browser Separation：aifree.dev 人工核验收录的免费额度/免费档，具体额度以官方页面为准（收录 2026-12-16）",
+      "url": "https://aifree.dev/offer/vocal-remover-online-free-browser",
+      "valid": "长期有效",
+      "source": "aifree.dev 变更日志（人工核验的新增福利）",
+      "added": "2026-12-26",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-cd45c0a3",
+      "name": "MuseAI Token（TG 机器人汇总）",
+      "type": "api",
+      "title": "MuseAI Token 免费渠道汇总：4 个 TG 机器人，XiaoFeng 白嫖 110 亿",
+      "detail": "MuseAI Token 免费渠道汇总：4 个 TG 机器人，XiaoFeng 白嫖 110 亿 额度：最高 110 亿 token 海外 · 社区转发。",
+      "url": "https://hao.bx9y.com.cn/tokens/deal_1796983510525_0s35v8.html",
+      "valid": "长期有效",
+      "source": "Token 白嫖通告（中文福利集合站·带人工核验）",
+      "added": "2026-12-26",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-d34bbec2",
+      "name": "AI福利站（apifuli）",
+      "type": "api",
+      "title": "AI福利站 apifuli：每天签到 ¥50，GPT-6.1/6.2 按 1% 计费",
+      "detail": "AI福利站 apifuli：每天签到 ¥50，GPT-6.1/6.2 按 1% 计费 额度：每天50元额度 国内直连 · 中转站。",
+      "url": "https://hao.bx9y.com.cn/tokens/deal_1797004330922_l03pci.html",
+      "valid": "长期有效",
+      "source": "Token 白嫖通告（中文福利集合站·带人工核验）",
       "added": "2026-12-26",
       "timeliness": "evergreen"
     },
@@ -582,18 +654,6 @@
       "timeliness": "evergreen"
     },
     {
-      "id": "x-6251448f",
-      "name": "Linux.do",
-      "type": "app",
-      "title": "柏林爱乐 2026 圣诞活动：Digital Concert Hall 限时赠送 7 天访问权限，新用户可叠加至 14 天",
-      "detail": "社区帖：今天试了下柏林爱乐 Digital Concert Hall 的圣诞活动，我新开了个账户发现常规新用户试用与圣诞活动可以叠加使用，共 7 + 7 天，无需绑卡，也不会自动续费。 如何领取 通过 常规免费试用页面 注册新账户。注册完成后自动获得 7 天完整访问权限，费用为 €0，不要求提供信用卡信息。 打开 圣诞活动兑换入口 ，兑换活动代码 DCH7JOY 。也可以前往 兑换页面 手动输入。 返回账户页面查看访问权限的到期日期。 注意事项 圣诞码的最晚兑换时间是 2026 年 12 月 26 日 ，已经激活的观看权益不会在 26 日提前结束。常规新用户试用不受这次活动日期限制。 免费期结束后不会自动转为付费订阅。目前官网的常规月费为 €16.90，是否继续订阅可以看完再决定。以上领取方式和截图情况是我在新账户上的",
-      "url": "https://linux.do/t/topic/3407923",
-      "valid": "剩 1 天",
-      "source": "Linux.do 最新帖（Discourse）",
-      "added": "2026-12-22",
-      "timeliness": "evergreen"
-    },
-    {
       "id": "x-250b5c60",
       "name": "Cue（Manus）",
       "type": "app",
@@ -780,7 +840,7 @@
       "title": "Gemini 学生教育福利",
       "detail": "Gemini（学生教育福利）：全球学生免费获得1年Google AI Pro/Plus订阅。门槛：需学生认证。规则以官方页面为准，随时可能调整。",
       "url": "https://opentherank.com/zh/ai-pricing/gemini/student-discount/",
-      "valid": "剩 6 天",
+      "valid": "剩 5 天",
       "source": "搜索·额度专项 2（中·近一月）",
       "added": "2026-12-18",
       "timeliness": "evergreen"
@@ -792,7 +852,7 @@
       "title": "豆包教师工作台 免费 AI 工具",
       "detail": "豆包教师工作台（免费 AI 工具）：教师资格认证后免费领 6 个月会员，价值 1000 元，含视频和图片额度。门槛：需教师认证。规则以官方页面为准，随时可能调整。",
       "url": "https://www.aipromonow.com/promos/doubao-teacher-6-months-free-membership",
-      "valid": "剩 37 天",
+      "valid": "剩 36 天",
       "source": "搜索·额度专项 2（中·近一月）",
       "added": "2026-12-18",
       "timeliness": "evergreen"
@@ -1524,7 +1584,7 @@
       "title": "天翼云电脑，手机号免费领1个月 4C8G 50M 120G 标准版AI云电脑，2500万tokens",
       "detail": "社区帖：天翼云电脑免费领1个月 4C8G 50M 120G 标准版AI云电脑，2500万tokens 活动时间 2026年12月2日10:00至12月30日24:00 在微信小程序 天翼AI云电脑 手机号登陆（用账号密码登录，领不了，提示要实名领取），首页活动领取。 账号没有云电脑才有1个月云电脑和2500万tokens。下载天翼云电脑软件使用，只想用tokens,也可以 网页登陆 ，在token中心-更多模型服务-API管理，生成key使用。 另外，天翼云手机-每日试用，每日可以试用5小时标准版云手机：4C8G 50M 64G。不知道什么时候结束，可以拼多多做活动领券用。 1 post - 1 participant Read full topic",
       "url": "https://linux.do/t/topic/3343495",
-      "valid": "剩 5 天",
+      "valid": "剩 4 天",
       "source": "Linux.do 最新帖（Discourse）",
       "added": "2026-12-11",
       "timeliness": "evergreen"
@@ -5364,7 +5424,7 @@
       "title": "Gladia",
       "detail": "Gladia 语音与音频 AI 基础设施平台，新用户注册即送 50 欧元免费额度（有效期 1 年） 额度：50 欧元 EUR Credits (1年有效)（2026-10-26 审核核验）",
       "url": "https://freetokens.info/platform/gladia/",
-      "valid": "剩 305 天",
+      "valid": "剩 304 天",
       "source": "FreeToken 情报局（免费 Token 额度汇总）",
       "added": "2026-11-12",
       "timeliness": "evergreen"
@@ -5376,7 +5436,7 @@
       "title": "免费领 2 个 CF Pro 计划二级域名（1 年有效期 · 注册即用无需审核 · nic.076666.xyz）",
       "detail": "免费领 2 个 CF Pro 计划二级域名（1 年有效期 · 注册即用无需审核 · nic.076666.xyz） 额度：每个账号可领 2 个 hostnames.io CF Pro 计划二级域名，有效期 1 年（到 2027-07-12 前可用），注册即用、无需审核。面板放开 CNAME / A / TXT / NS / MX / AAAA / URL 记录类型；因系统 bug（老用户过期域名记录删不掉），域名记录额度调整为每月 4 个 国内直连 · 社区转发。",
       "url": "https://hao.bx9y.com.cn/tokens/bp-nic-076666-cf-pro-subdomain.html",
-      "valid": "剩 199 天",
+      "valid": "剩 198 天",
       "source": "Token 白嫖通告（中文福利集合站·带人工核验）",
       "added": "2026-11-12",
       "timeliness": "evergreen"
@@ -13704,7 +13764,7 @@
       "title": "教师认证免费领 3 个月 WPS AI 体验卡（截至 2027-12-31）",
       "detail": "完成教师身份认证的 WPS 用户，在活动期内可免费领取 3 个月 WPS AI 体验卡，覆盖 AI 写作、PPT 生成、文档总结等能力。认证路径：WPS App 内搜索「教师认证」，或支付宝搜索「我的WPS会员」→「教师认证」。活动持续至 2027-12-31，同一用户（同账号/同支付宝/同手机号视为同一用户）限领一次。",
       "url": "https://www.wps.cn/",
-      "valid": "剩 371 天",
+      "valid": "剩 370 天",
       "source": "WPS 官方",
       "added": "2026-10-17",
       "timeliness": "evergreen"
@@ -13740,7 +13800,7 @@
       "title": "腾讯混元新人免费体验包（每模型可领，截至 2026-12-31）",
       "detail": "腾讯云 TokenHub / 混元大模型对新用户开放免费体验：每个模型可分别领取免费额度（如混元生图、混元对话等），适合先零成本试用再决定采购。活动截至 2026-12-31，过期后免费额度清零，请以腾讯云官方活动页为准。",
       "url": "https://cloud.tencent.com/product/hunyuan",
-      "valid": "剩 6 天",
+      "valid": "剩 5 天",
       "source": "腾讯云官网",
       "added": "2026-10-16",
       "timeliness": "promo"
