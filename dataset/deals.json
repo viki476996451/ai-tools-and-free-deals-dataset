@@ -23,10 +23,10 @@
     "license": "CC BY 4.0",
     "note": "公开目录数据，源站每小时更新，本仓库每日自动同步。字段已脱敏，不含浏览统计与内部来源字段。",
     "dataset": "deals",
-    "count": 1264,
+    "count": 1267,
     "source_page": "https://aispoils.com/",
     "source_api": "https://aispoils.com/api/deals",
-    "source_updated": "2026-12-29"
+    "source_updated": "2026-12-30"
   },
   "items": [
     {
@@ -74,6 +74,42 @@
       "url": "https://aifree.dev/offer/tokenrouter-free-models",
       "valid": "长期有效",
       "source": "aifree.dev 变更日志（人工核验的新增福利）",
+      "added": "2026-12-29",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "oaklm-oaklm",
+      "name": "OakLM",
+      "type": "api",
+      "title": "OakLM 免费 API 额度",
+      "detail": "OakLM（免费 API 额度）：有免费档；注册即可使用。具体额度与规则以官方页面为准，随时可能调整。",
+      "url": "https://free-llm.com/provider/oaklm",
+      "valid": "长期有效",
+      "source": "Free-LLM",
+      "added": "2026-12-29",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-f81173bd-1",
+      "name": "Google AI",
+      "type": "student",
+      "title": "Google AI 学生教育福利",
+      "detail": "Google AI（学生教育福利）：学生可享受 12 个月免费使用 Google AI Pro。门槛：需学生认证。规则以官方页面为准，随时可能调整。",
+      "url": "https://support.google.com/googleone/answer/17422238?hl=ja",
+      "valid": "长期有效",
+      "source": "搜索·额度/会员/订阅专项（中）",
+      "added": "2026-12-29",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-3ba718aa",
+      "name": "Linux.do",
+      "type": "api",
+      "title": "国家超算中心每天领取3000万token",
+      "detail": "社区帖：https://www.scnet.cn 直接把网址发给muse让它领就行了 5 posts - 4 participants Read full topic",
+      "url": "https://linux.do/t/topic/3451530",
+      "valid": "长期有效",
+      "source": "Linux.do 最新帖（Discourse）",
       "added": "2026-12-29",
       "timeliness": "evergreen"
     },
