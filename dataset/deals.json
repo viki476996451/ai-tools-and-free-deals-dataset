@@ -23,12 +23,36 @@
     "license": "CC BY 4.0",
     "note": "公开目录数据，源站每小时更新，本仓库每日自动同步。字段已脱敏，不含浏览统计与内部来源字段。",
     "dataset": "deals",
-    "count": 1269,
+    "count": 1275,
     "source_page": "https://aispoils.com/",
     "source_api": "https://aispoils.com/api/deals",
-    "source_updated": "2026-12-31"
+    "source_updated": "2027-01-01"
   },
   "items": [
+    {
+      "id": "x-abd467ae-10",
+      "name": "OpenRouter",
+      "type": "api",
+      "title": "OpenRouter 免费 API 额度",
+      "detail": "OpenRouter（免费 API 额度）：新用户少量免费额度，模型50请求/天。门槛：仅新用户。规则以官方页面为准，随时可能调整。",
+      "url": "https://freemodels.net/",
+      "valid": "长期有效",
+      "source": "搜索·额度专项 2（中·近一月）",
+      "added": "2027-01-01",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-abd467ae-11",
+      "name": "OpenRouter",
+      "type": "api",
+      "title": "OpenRouter 免费 API 额度",
+      "detail": "OpenRouter（免费 API 额度）：新用户注册送 1000 美元 API 额度，无需绑卡，额度永久有效。门槛：仅新用户。规则以官方页面为准，随时可能调整。",
+      "url": "https://www.youtube.com/watch?v=d97rvmKUwkY",
+      "valid": "长期有效",
+      "source": "搜索·额度/会员/订阅专项（英）",
+      "added": "2027-01-01",
+      "timeliness": "evergreen"
+    },
     {
       "id": "x-505225f1",
       "name": "腾讯云国际站TokenHub",
@@ -42,13 +66,85 @@
       "timeliness": "evergreen"
     },
     {
+      "id": "x-2b0d1464",
+      "name": "KRAFTON Raon",
+      "type": "api",
+      "title": "KRAFTON Raon 免费 API 额度",
+      "detail": "KRAFTON Raon（免费 API 额度）：新用户注册30天免费API额度。门槛：仅新用户。规则以官方页面为准，随时可能调整。",
+      "url": "https://free-llm.com/provider/krafton-raon",
+      "valid": "长期有效",
+      "source": "Free-LLM",
+      "added": "2026-12-31",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-279e2dfd",
+      "name": "Adaption Labs",
+      "type": "app",
+      "title": "Adaption Labs：注册送 1,000 Credits（约 $1,000），走邀请链接再 +250",
+      "detail": "Adaption Labs：注册送 1,000 Credits（约 $1,000），走邀请链接再 +250 额度：注册 1,000 Credits；走邀请链接再 +250 海外 · 官方直营。",
+      "url": "https://hao.bx9y.com.cn/tokens/deal_1798696275145_4flbqw.html",
+      "valid": "长期有效",
+      "source": "Token 白嫖通告（中文福利集合站·带人工核验）",
+      "added": "2026-12-31",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-477981c6",
+      "name": "Linux.do",
+      "type": "app",
+      "title": "元旦快乐，年末助力jy们加速摸鱼送1000刀6.3-astra(第二话)",
+      "detail": "社区帖：年末助力jy们加速摸鱼送1000刀6.3-astra，约7亿token，直到用完或者号死掉，已fast加速，硬性要求： codex客户端，新会话使用 ；为提高体验质量，只有15个坑位！！！后续额度消耗完号还没有死的话继续发！！！ baseUrl:aHR0cHM6Ly9sdWNreWFwaS52aXA= key:c2std2oxaFlFeExLdFpKS3VIeDYwekpnMWY4RWVYUWxyOVBWQ3JaeXpWTTFpZnBFWVhw 403为非codex客户端，429就是会话满啦！！！非活跃会话20分钟自动踢！！！ 前两个帖子没有码都被删帖啦 如有其他报错可以吧报错内容发出来！ 我看后台有好多非codex客户端打进来，或者不是新会话打进来！佬们看清楚条件呀 1 post - 1 participan",
+      "url": "https://linux.do/t/topic/3459926",
+      "valid": "长期有效",
+      "source": "Linux.do 最新帖（Discourse）",
+      "added": "2026-12-31",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-3be0edaa",
+      "name": "Linux.do",
+      "type": "app",
+      "title": "剪映国际版7天pro会员",
+      "detail": "社区帖：领了ADC 30000积分的佬们，可以在试一下 貌似需要未安装过剪映国际版桌面端的用户 https://www.capcut.com/capcut_pc_web/fission_receive?code=sMaYSi48742204&amp;lng=zh-Hans 1 post - 1 participant Read full topic",
+      "url": "https://linux.do/t/topic/3460248",
+      "valid": "限时有效",
+      "source": "Linux.do 最新帖（Discourse）",
+      "added": "2026-12-31",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-db00346d",
+      "name": "Linux.do",
+      "type": "app",
+      "title": "谷歌老号领0元pro 一个月",
+      "detail": "社区帖：谷歌老号进去google one 看有没有0元，直接绑卡就过 记得点赞评论 新号一般是9.99一个月，持续两个月 1 post - 1 participant Read full topic",
+      "url": "https://linux.do/t/topic/3461144",
+      "valid": "限时有效",
+      "source": "Linux.do 最新帖（Discourse）",
+      "added": "2026-12-31",
+      "timeliness": "evergreen"
+    },
+    {
+      "id": "x-c11f48d0",
+      "name": "Linux.do",
+      "type": "app",
+      "title": "【AI4S】过什么元旦，起来卷！送点积分给科研老哥们蹬！🎁",
+      "detail": "社区帖：2026 年的最后一天，感谢各位佬友一直以来对 Apevon Science 的支持和鞭策！给大家准备了一份跨年礼物。 每人 3000 积分，限量 300 份，新老用户均可参与！ 兑换码： XBFEMS Apevon Science Apevon Science｜AI for Science 平台 - 自主科研智能体 Apevon Science 是面向科研场景的 AI for Science(AI4S)平台，为高校与科研机构的研究者提供可追溯、可复现、自主执行的科研智能体，完成从假设到验证的研究闭环。 注册或登录后，点击左下角个人头像 →「兑换码」→ 输入兑换码 → 立即兑换。 积分到账后 30 天内有效，兑换截止至 2027 年 1 月 31 日 17:13，领完即止。已领取其他互斥推广码的用户无法重复领取",
+      "url": "https://linux.do/t/topic/3461054",
+      "valid": "长期有效",
+      "source": "Linux.do 最新帖（Discourse）",
+      "added": "2026-12-31",
+      "timeliness": "evergreen"
+    },
+    {
       "id": "x-99fa70cc",
       "name": "Linux.do",
       "type": "api",
       "title": "【富可敌国】【抽奖中！】【TPSRouter】欢庆元旦，再抽 10 位佬友，每人 10 刀 API 额度！",
       "detail": "社区帖：各位佬，上一轮 10 刀 API 额度抽奖已经开奖啦，感谢大家捧场！元旦继续给大家送福利，再抽一轮！ 抽奖福利 中奖名额： 10 位 每人奖励： 10 刀 API 额度 开奖时间： 2027 年 1 月 10 日（星期日）18:00 参与方式 在本帖下方回复 TPSRouter 站内用户 ID： ID：你的 TPSRouter 站内用户 ID 每位用户限参与一次，重复回复只计一次，请勿刷楼。 请填写真实有效的站内用户 ID。 使用 LINUX DO 抽奖工具 开奖，中奖名单将在本帖公布，核验后发放至对应账户。 如果抽奖工具抽中了我在本帖的回复，那么我回复的那位佬友就中奖了！当然，该佬友也需要符合有效参与条件。 还没有账号的佬可以 点这里注册 TPSRouter 隔壁也有活动 邀请新人返现：每人最高返 25 元，",
       "url": "https://linux.do/t/topic/3454793",
-      "valid": "剩 11 天",
+      "valid": "剩 10 天",
       "source": "Linux.do 最新帖（Discourse）",
       "added": "2026-12-30",
       "timeliness": "evergreen"
@@ -1122,25 +1218,13 @@
       "timeliness": "evergreen"
     },
     {
-      "id": "x-ffba55f0",
-      "name": "Gemini",
-      "type": "student",
-      "title": "Gemini 学生教育福利",
-      "detail": "Gemini（学生教育福利）：全球学生免费获得1年Google AI Pro/Plus订阅。门槛：需学生认证。规则以官方页面为准，随时可能调整。",
-      "url": "https://opentherank.com/zh/ai-pricing/gemini/student-discount/",
-      "valid": "剩 1 天",
-      "source": "搜索·额度专项 2（中·近一月）",
-      "added": "2026-12-18",
-      "timeliness": "evergreen"
-    },
-    {
       "id": "x-1e41caaf",
       "name": "豆包教师工作台",
       "type": "app",
       "title": "豆包教师工作台 免费 AI 工具",
       "detail": "豆包教师工作台（免费 AI 工具）：教师资格认证后免费领 6 个月会员，价值 1000 元，含视频和图片额度。门槛：需教师认证。规则以官方页面为准，随时可能调整。",
       "url": "https://www.aipromonow.com/promos/doubao-teacher-6-months-free-membership",
-      "valid": "剩 32 天",
+      "valid": "剩 31 天",
       "source": "搜索·额度专项 2（中·近一月）",
       "added": "2026-12-18",
       "timeliness": "evergreen"
@@ -5700,7 +5784,7 @@
       "title": "Gladia",
       "detail": "Gladia 语音与音频 AI 基础设施平台，新用户注册即送 50 欧元免费额度（有效期 1 年） 额度：50 欧元 EUR Credits (1年有效)（2026-10-26 审核核验）",
       "url": "https://freetokens.info/platform/gladia/",
-      "valid": "剩 300 天",
+      "valid": "剩 299 天",
       "source": "FreeToken 情报局（免费 Token 额度汇总）",
       "added": "2026-11-12",
       "timeliness": "evergreen"
@@ -5712,7 +5796,7 @@
       "title": "免费领 2 个 CF Pro 计划二级域名（1 年有效期 · 注册即用无需审核 · nic.076666.xyz）",
       "detail": "免费领 2 个 CF Pro 计划二级域名（1 年有效期 · 注册即用无需审核 · nic.076666.xyz） 额度：每个账号可领 2 个 hostnames.io CF Pro 计划二级域名，有效期 1 年（到 2027-07-12 前可用），注册即用、无需审核。面板放开 CNAME / A / TXT / NS / MX / AAAA / URL 记录类型；因系统 bug（老用户过期域名记录删不掉），域名记录额度调整为每月 4 个 国内直连 · 社区转发。",
       "url": "https://hao.bx9y.com.cn/tokens/bp-nic-076666-cf-pro-subdomain.html",
-      "valid": "剩 194 天",
+      "valid": "剩 193 天",
       "source": "Token 白嫖通告（中文福利集合站·带人工核验）",
       "added": "2026-11-12",
       "timeliness": "evergreen"
@@ -14040,7 +14124,7 @@
       "title": "教师认证免费领 3 个月 WPS AI 体验卡（截至 2027-12-31）",
       "detail": "完成教师身份认证的 WPS 用户，在活动期内可免费领取 3 个月 WPS AI 体验卡，覆盖 AI 写作、PPT 生成、文档总结等能力。认证路径：WPS App 内搜索「教师认证」，或支付宝搜索「我的WPS会员」→「教师认证」。活动持续至 2027-12-31，同一用户（同账号/同支付宝/同手机号视为同一用户）限领一次。",
       "url": "https://www.wps.cn/",
-      "valid": "剩 366 天",
+      "valid": "剩 365 天",
       "source": "WPS 官方",
       "added": "2026-10-17",
       "timeliness": "evergreen"
@@ -14068,18 +14152,6 @@
       "source": "阿里云官方",
       "added": "2026-10-17",
       "timeliness": "evergreen"
-    },
-    {
-      "id": "tencent-hunyuan",
-      "name": "腾讯混元",
-      "type": "api",
-      "title": "腾讯混元新人免费体验包（每模型可领，截至 2026-12-31）",
-      "detail": "腾讯云 TokenHub / 混元大模型对新用户开放免费体验：每个模型可分别领取免费额度（如混元生图、混元对话等），适合先零成本试用再决定采购。活动截至 2026-12-31，过期后免费额度清零，请以腾讯云官方活动页为准。",
-      "url": "https://cloud.tencent.com/product/hunyuan",
-      "valid": "剩 1 天",
-      "source": "腾讯云官网",
-      "added": "2026-10-16",
-      "timeliness": "promo"
     },
     {
       "id": "xai-grok",
