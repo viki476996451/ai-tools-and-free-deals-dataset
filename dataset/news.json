@@ -23,10 +23,10 @@
     "license": "CC BY 4.0",
     "note": "公开目录数据，源站每小时更新，本仓库每日自动同步。字段已脱敏，不含浏览统计与内部来源字段。",
     "dataset": "news",
-    "count": 149,
+    "count": 150,
     "source_page": "https://aitujian.cn/news.html",
     "source_api": "https://aitujian.cn/api/news",
-    "source_updated": "2027-01-01"
+    "source_updated": "2027-01-02"
   },
   "items": [
     {
@@ -47,57 +47,12 @@
       "date": "12-31"
     },
     {
-      "title": "ChatGPT 桌面上传本地代码并关闭培训和分析",
-      "title_en": "ChatGPT Desktop uploads local code with training and analytics off",
-      "tag": "Hacker News",
-      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "desc": "https://github.com/openai/codex/issues/71902https://x.com/thsottiaux/status/213870511070336332 评论 URL:https://news.ycombinator.com/item?id=51133672 互联网档案馆的存檔，存档日期2011-07-02. 诗",
-      "slug": "db686679e2",
-      "date": "12-31"
-    },
-    {
-      "title": "从私有投研到开源：当我们把 Agent 产品重做一遍",
-      "title_en": "From private investment to open source: when we redo Agent's product,",
-      "tag": "掘金",
-      "url": "https://juejin.cn/post/7725355185446469659",
-      "desc": "从私有 ETF Agent 到开源实现，回看如何缩小交付范围、保留结果契约与失败反例，再用独立测评验证一次真正的重做。",
-      "slug": "5cdfdfe92d",
-      "date": "12-31"
-    },
-    {
-      "title": "\"够了\" 本地对Mac的推论",
-      "title_en": "\"Good Enough\" Local Inference on Mac",
-      "tag": "Hacker News",
-      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "desc": "文章 URL:https://www.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/ 评论 URL:https://news.ycombinator.com/item?id=51132881",
-      "slug": "623020be02",
-      "date": "12-31"
-    },
-    {
       "title": "前沿雷达6号：在其技术可复制的时代思考",
       "title_en": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
       "tag": "The Decoder",
       "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
       "desc": "Anthropic数学家莱文特·阿尔波赫(Levent Alpöge)用Claude证明了里曼的假说，然而他却将这一成就描述为\"主要引导光的丧失\". 连接",
       "slug": "2210fecc3f",
-      "date": "12-31"
-    },
-    {
-      "title": "Epic Games掌门人:AI 时代的游戏开发者将获得十倍以上效率提升 传统工作室只剩数月适应期",
-      "title_en": "Head of Epic Games: Aging Game Developers will be more than 10 times more efficient.",
-      "tag": "cnBeta",
-      "url": "https://www.cnbeta.com.tw/articles/game/1593578.htm",
-      "desc": "Epic Games 创始人兼大股东蒂姆·斯威尼(Tim Sweeney)近日再次就 AI 对游戏行业的影响发表言论，在社交媒体上引发热议。事情起因于斯威尼指出，Adobe、Chegg 和 Duolingo 等公司的市值大幅缩水，主要原因在于未能适应 AI 革命。他随后表示，游戏开发者如今面临同样的困境:三个月前，AI",
-      "slug": "d4685854ac",
-      "date": "12-31"
-    },
-    {
-      "title": "换主半年后签下31.61亿算力大单，金海高科第二曲线待验收",
-      "title_en": "Signing a $3.161 billion counter in six months.",
-      "tag": "钛媒体",
-      "url": "https://www.tmtpost.com/8259607.html",
-      "desc": "算力大单是否能转化为业绩，还要看后面几个交付节点。",
-      "slug": "c2b996469b",
       "date": "12-31"
     },
     {
@@ -110,48 +65,12 @@
       "date": "12-31"
     },
     {
-      "title": "英国招聘巨头负责人警告:AI正“吞噬”编程与应届生岗位",
-      "title_en": "The British recruitment of giants warns that AI is “absorbing” the programming and the job.",
-      "tag": "cnBeta",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593572.htm",
-      "desc": "近来，一些AI支持者对“人工智能正在摧毁就业市场”的说法提出反驳，但英国最大招聘公司Reed的首席执行官兼董事长詹姆斯·里德(James Reed)并不认同。他表示，英国的工作岗位正被AI“吞噬”，受冲击最明显的是应届毕业生岗位和编程类岗位。 阅读全文",
-      "slug": "d7462c7867",
-      "date": "12-31"
-    },
-    {
-      "title": "CarEdge Reports 买家储蓄来自AI-Led 商人谈判",
-      "title_en": "CarEdge Reports Buyer Savings From AI-Led Dealer Negotiations",
-      "tag": "Unite.AI",
-      "url": "https://www.unite.ai/caredge-reports-buyer-savings-from-ai-led-dealer-negotiations/",
-      "desc": "自2025年7月以来，CardEdge 称公司收购agent的AI已处理了184 146次经销商外联会议，在该公司的qu项下产生了1.029亿美元的买方储蓄。",
-      "slug": "b1486fca14",
-      "date": "12-31"
-    },
-    {
-      "title": "Claude被曝外传私密聊天标题 另一名博主实测发现保护机制",
-      "title_en": "Claude was exposed to private chat titles, and another blogger was able to detect protective mechanisms.",
-      "tag": "cnBeta",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593558.htm",
-      "desc": "12月31日，针对AI公司Anthropic旗下Claude桌面应用被指向第三方发送用户私密聊天标题一事，科技博主Chubby最新公布的复测结果显示，他在自己的Mac电脑上发现了账户信息和设备指纹被发送的记录，但未发现私密聊天标题或具体聊天链接被传输的记录。 阅读全文",
-      "slug": "7811aaf1f4",
-      "date": "12-31"
-    },
-    {
       "title": "改变一个字将AI探测器Pangram的判断从100%AI翻到完全人性",
       "title_en": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
       "tag": "The Decoder",
       "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
       "desc": "在一篇文章中将\"Claude\"替换为\"Chrome\"，将AI探测器Pangram的判决从100%AI翻转到100%人类。 首席执行官Max Spero 称改进是",
       "slug": "cd7261af52",
-      "date": "12-31"
-    },
-    {
-      "title": "性能提示",
-      "title_en": "Performance Prompts",
-      "tag": "Hacker News",
-      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-      "desc": "文章 URL: https://www.brendangregg.com/blog/2026-12-29/ 性能-prompts.html 评论 URL:https://news.ycombinator.com/roble?id=51131787 点：286#Co.",
-      "slug": "c2bb472e8c",
       "date": "12-31"
     },
     {
@@ -215,15 +134,6 @@
       "date": "12-31"
     },
     {
-      "title": "Anthropic抵御黑客作为CEO Dario Amodei承诺将安全作为其\"最优先事项\"",
-      "title_en": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
-      "tag": "The Decoder",
-      "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
-      "desc": "与Google不同，Anthropic本周不让黑客出道，但CEO达里奥·阿莫代·称幸运可以扮演大角色。 公司已经把一些最好的开发商搬到了",
-      "slug": "1697196ec9",
-      "date": "12-31"
-    },
-    {
       "title": "InfoQ 2026 年 Java 趋势报告：Java 没有过时，稳定的 API 反而让 AI 更容易写好代码",
       "title_en": "InfoQ 2026 Java Trends Report: Java is not obsolete, stable API makes it easier for AI to write code",
       "tag": "InfoQ中文",
@@ -258,24 +168,6 @@
       "date": "12-31"
     },
     {
-      "title": "中国拟立AI法，大厂迎来新考验",
-      "title_en": "China's proposed AI law.",
-      "tag": "钛媒体",
-      "url": "https://www.tmtpost.com/8259269.html",
-      "desc": "中国拟立AI法，大厂迎来新考验",
-      "slug": "efeeb72461",
-      "date": "12-31"
-    },
-    {
-      "title": "后Astra时代，视触觉如何撬动机器人数据的下个千万小时？",
-      "title_en": "In the post-Astra era, how does the visual touch break robot data for the next 10 million hours?",
-      "tag": "钛媒体",
-      "url": "https://www.tmtpost.com/8259191.html",
-      "desc": "与李瑞聊：从MIT到纬钛机器人的十年",
-      "slug": "53dda28f8e",
-      "date": "12-31"
-    },
-    {
       "title": "朗兰兹纲领可能已部分解决 — 一位匿名用户向 GitHub 上传了一份 AI 完成的证明，声称解决了朗兰兹纲领的大部分",
       "title_en": "The Langlands platform may have been partially resolved -- an anonymous user uploaded an AI completed certificate to GitHub claiming to have solved most of the Langlands program.",
       "tag": "Solidot",
@@ -285,64 +177,12 @@
       "date": "12-31"
     },
     {
-      "title": "Anthropic岁末大乱斗：Amodei年终宣言如“废话”，开发者困境明年继续",
-      "title_en": "Anthropic’s End-of-Year Fighting: Amodei’s End-of-Year Declaration like “Bullshit” continues next year.",
-      "tag": "InfoQ中文",
-      "url": "https://www.infoq.cn/article/kBF3Us7OeLiPCrhyIW9s?utm_source=rss&utm_medium=article",
-      "slug": "ad3f6f2390",
-      "date": "12-31"
-    },
-    {
-      "title": "400台机器人，“洗”出了2027具身智能分水岭",
-      "title_en": "400 robots, \"cleaning\" 2027 intelligent watersheds.",
-      "tag": "钛媒体",
-      "url": "https://www.tmtpost.com/8258722.html",
-      "desc": "具身智能开启“干中学”时代",
-      "slug": "b0ce8be938",
-      "date": "12-31"
-    },
-    {
-      "title": "AI抢入口，即时零售抢供给：互联网巨头进入效率竞争时代",
-      "title_en": "AI, Instant Retail, Supply: Internet giants entering the era of efficient competition",
-      "tag": "钛媒体",
-      "url": "https://www.tmtpost.com/8255337.html",
-      "desc": "当电商增长逐渐触及天花板，用亏损换增长的模式逐渐失效，互联网巨头争夺的重点，正在从流量转向交易。",
-      "slug": "5d18d1c4f5",
-      "date": "12-31"
-    },
-    {
-      "title": "Pudu机器人融资大约150M美元，价值2B+，用于扩大制造",
-      "title_en": "Pudu Robotics Raises About $150M at $2B+ Valuation to Expand Manufacturing",
-      "tag": "Unite.AI",
-      "url": "https://www.unite.ai/pudu-robotics-raises-about-150m-at-2b-plus-valuation-to-expand-manufacturing/",
-      "desc": "Pudu Robotics拥有约1.5亿美元的新的资金，在准备扩大制造业和",
-      "slug": "a25e5c0387",
-      "date": "12-31"
-    },
-    {
-      "title": "NAVER 将 Bird AI Agent 与 SmartPlace 存储工具集成",
-      "title_en": "NAVER Integrates Bird AI Agent with SmartPlace Store Tools",
-      "tag": "Unite.AI",
-      "url": "https://www.unite.ai/naver-integrates-bird-ai-agent-with-smartplace-store-tools/",
-      "desc": "NAVER已经将其Bird AI agent连接到SmartPlace，让Place企业所有者有一个对话方式来管理商店信息，营销和选择stati",
-      "slug": "4e9f58ee46",
-      "date": "12-31"
-    },
-    {
       "title": "Google AI Studio：更多发布，查看您的数据，跟踪使用情况",
       "title_en": "Google AI Studio: Publish more, see your data, track usage",
       "tag": "Google Developers",
       "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
       "desc": "Google AI Studio推出三款建设应用升级：免费发布最多10个应用，使用内置的Firestore Databas检查和编辑直播数据。",
       "slug": "b04ac1501f",
-      "date": "12-31"
-    },
-    {
-      "title": "让 Agent 住进操作系统，龙蜥想清楚了两件事",
-      "title_en": "Let Agent live in the operating system. The iguana figured out two things.",
-      "tag": "InfoQ中文",
-      "url": "https://www.infoq.cn/article/CycgVyolmKc8Di5oaswI?utm_source=rss&utm_medium=article",
-      "slug": "b9f8196623",
       "date": "12-31"
     },
     {
@@ -364,21 +204,21 @@
       "date": "12-31"
     },
     {
+      "title": "8192张昇腾芯片训的国产大模型，开源了！智能指数超DeepSeek",
+      "title_en": "8192 nationally produced LLM, open source!",
+      "tag": "智东西",
+      "url": "https://zhidx.com/p/625562.html",
+      "desc": "智东西 作者 | 杨京丽 编辑 | 李水青 智东西12月31日消息，昨日，中国电信人工智能科技有限公司星辰AGI实验室开源星辰语义大模型Xing4.1-Flash。该模型全程基于8192张昇腾910C芯片与国产训练框架昇思MindSpore训练，采用稀疏混合专家（MoE）架构，总参数量为285B、单次激活参数17B，原",
+      "slug": "3315c82ea2",
+      "date": "12-31"
+    },
+    {
       "title": "六角未来提出 VisionCoder，通过三维物体重建增强多模态模型的物理理解能力",
       "title_en": "The six-angle future proposes VisionCoder to re-establish the physical understanding of multi-modular models through three-dimensional objects.",
       "tag": "开源中国",
       "url": "https://www.oschina.net/doc/887",
       "desc": "看一段柜门开合的视频，模型能否判断转轴的位置、门板能转过的角度，以及松手后门板会怎样运动？六角未来（HexaFuture）团队在 VisionCoder 中把这些问题转化为编程任务。模型先观察物体静止时的多角度画面，再查看可动部件受力和释放的过程，随后生成一份可在 MuJoCo 物理引擎中运行的仿真程序。研究者对重建物",
       "slug": "3c1e586d4d",
-      "date": "12-31"
-    },
-    {
-      "title": "三张图重排具身智能赛道：跑得快的未必值钱｜钛媒体研究院联合智源研究院发布《具身智能商业化落地白皮书 2026》",
-      "title_en": "Three charts to reset the smart track: publish White Paper on Smart Commercialization 2026 of the Joint Institute of the Media Studies",
-      "tag": "钛媒体",
-      "url": "https://www.tmtpost.com/8259185.html",
-      "desc": "揭示技术供给与产业需求之间的差距。",
-      "slug": "fd1a837aa1",
       "date": "12-31"
     },
     {
@@ -391,12 +231,21 @@
       "date": "12-31"
     },
     {
-      "title": "AI算力的下一个瓶颈在网络建设丨ToB产业观察",
-      "title_en": "The next bottleneck of AI's calculus is Web Building ToB Industry Watch.",
-      "tag": "钛媒体",
-      "url": "https://www.tmtpost.com/8259245.html",
-      "desc": "如今，网络从算力基础设施背后的“管道”，变成决定算力能否被真正用起来的“发动机”之一。",
-      "slug": "6f71aa7be4",
+      "title": "这年头具身大模型的就业面，属实有点广了啊…",
+      "title_en": "It's been a while since I've been employed as LLM.",
+      "tag": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520408.html",
+      "desc": "模型能力用于新的行业作业任务",
+      "slug": "f79763c553",
+      "date": "12-31"
+    },
+    {
+      "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+      "title_en": "The King of Alexander searched for \"anti-humans\": \"The humans are too weak, and AI's business will be blown away by giants.\"",
+      "tag": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520409.html",
+      "desc": "「我们真是一群弱智。」",
+      "slug": "5bbfb68d1c",
       "date": "12-31"
     },
     {
@@ -406,6 +255,24 @@
       "url": "https://zhidx.com/p/625357.html",
       "desc": "智东西 作者 | 江宇 编辑 | 心缘 一颗价值数万美元的英伟达GPU，除了训练大模型、生成视频、编写代码，还能用来干什么？ 有人还想到，用它去烤番茄干。 智东西12月31日报道，据日本农业媒体Mynavi Agriculture 12月24日报道，日本福井县一座总投资约216亿日元（约合人民币8.8亿元）的AI数据中",
       "slug": "49264e64bc",
+      "date": "12-31"
+    },
+    {
+      "title": "马未都谈AI短剧：中国人的审美，三千年来一直在由雅到俗",
+      "title_en": "Ma hasn't talked about Ai shorts: Chinese aesthetics have been from yakuza for 3,000 years.",
+      "tag": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520392.html",
+      "desc": "唐诗、宋词、元曲、明清小说、AI短剧。",
+      "slug": "c4718e2bbf",
+      "date": "12-31"
+    },
+    {
+      "title": "清华三兄弟：Skydive还需要更本质的创新",
+      "title_en": "The Qinghua brothers: Skydive needs more radical innovation.",
+      "tag": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520348.html",
+      "desc": "时空稀疏视觉大模型XeeAGI，面世了",
+      "slug": "9b2ce297e8",
       "date": "12-31"
     },
     {
@@ -436,12 +303,39 @@
       "date": "12-31"
     },
     {
+      "title": "全球AI最野考场竟藏在B站，还炸出了顶尖模型厂商？！",
+      "title_en": "The world's worst AIA. is hiding in Bilibili and blowing up top models?",
+      "tag": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520322.html",
+      "desc": "连10后都进命题组了",
+      "slug": "098c2c9948",
+      "date": "12-31"
+    },
+    {
       "title": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画",
       "title_en": "MAGI-2.5: I've saved all my creativity, and I've made AI the director of a multi-year animation.",
       "tag": "爱范儿",
       "url": "https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign",
       "desc": "MAGI-2.5 拍戏，Agent 导演，2027 我们负责睡大觉#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
       "slug": "f5383baef3",
+      "date": "12-31"
+    },
+    {
+      "title": "Manifold AI流形空间获超 3 亿元A1轮融资，构建国产「具身 Astra」",
+      "title_en": "Manifold AI has over 300 million yuan A1-round financing to build a national \"body astra\"",
+      "tag": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520317.html",
+      "desc": "Manifold AI流形空间宣布完成超 3 亿元 A1轮融资",
+      "slug": "351b657028",
+      "date": "12-31"
+    },
+    {
+      "title": "国际双榜 SOTA！百曜科技发布 RSI 生命科学研发智能体 Halo",
+      "title_en": "publish RSI Life Sciences Development AI agent Halo",
+      "tag": "量子位",
+      "url": "https://www.qbitai.com/2026/12/520306.html",
+      "desc": "Halo 的内测特别版 CellAura，面向生命科学研究者、科研机构及生物医药研发团队开放邀请制内测",
+      "slug": "8dd54a8f37",
       "date": "12-31"
     },
     {
@@ -463,37 +357,11 @@
       "date": "12-31"
     },
     {
-      "title": "Unsloth 创意工作室",
-      "title_en": "Unsloth Creative Studio",
-      "tag": "ProductHunt",
-      "url": "https://www.producthunt.com/products/unsloth",
-      "slug": "7cb5ac7e32",
-      "date": "12-31"
-    },
-    {
       "title": "200+任务零样本泛化、89倍效率硬刚GPT-Ada！具身模型“支楞”起来了",
       "title_en": "200+0sample panoramic, 89 times more efficient GPT-Ada!",
       "tag": "量子位",
       "url": "https://www.qbitai.com/2026/12/520277.html",
       "slug": "e68456f6ff",
-      "date": "12-31"
-    },
-    {
-      "title": "威云创达Day 0支持Sand.ai新一代模型MAGI-2本地部署，加速AI视频创作技术落地",
-      "title_en": "Day 0 for Sand.ai's new generation model MAGI-2 is deployed locally to accelerate the deployment of AI video creation technology Land",
-      "tag": "量子位",
-      "url": "https://www.qbitai.com/2026/12/520260.html",
-      "desc": "让前沿模型真正服务于生产",
-      "slug": "fd33010ca2",
-      "date": "12-31"
-    },
-    {
-      "title": "亚马逊云科技 re:Invent 2026：以五层技术栈，推动 Agent 从演示走向生产",
-      "title_en": "Amazon cloud technology re:Invent 2026: Pushing Agent from demonstration to production with five layers of technology",
-      "tag": "开源中国",
-      "url": "https://www.oschina.net/news/504672",
-      "desc": "在 12 月初于拉斯维加斯举办的第十五届 re:Invent 上，亚马逊云科技围绕 \"如何把 Agent 从演示带向生产\" 这一核心命题，发布了一系列新品与升级，覆盖面向Agent的5层技术栈：芯片算力、数据、推理、Agent 平台与 Agentic 应用。 亚马逊云科技 CEO Matt Garman 观察到，如今云",
-      "slug": "2d4ca2a92b",
       "date": "12-31"
     },
     {
@@ -515,29 +383,11 @@
       "date": "12-31"
     },
     {
-      "title": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
-      "title_en": "This year's collection is expected to break hundreds of billions of dollars/WeChat chat record back-ups.",
-      "tag": "爱范儿",
-      "url": "https://www.ifanr.com/1705509?utm_source=rss&utm_medium=rss&utm_campaign",
-      "desc": "· 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗 · Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台 · 高盛预计，AI 相关安全支出年增速或达 45% 至 50%#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
-      "slug": "7ec73079d2",
-      "date": "12-31"
-    },
-    {
       "title": "Grok 5 β,Anthropic优先安全 Qwen-Image-3.5",
       "title_en": "Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨",
       "tag": "TLDR AI",
       "url": "https://tldr.tech/ai/2026-12-31",
       "slug": "119e51b598",
-      "date": "12-31"
-    },
-    {
-      "title": "报告：SpaceX暂停雇员通过AI蒸馏访问Anthropic模型",
-      "title_en": "Report: SpaceX suspended employees’ access to Anthropic models over AI distillation",
-      "tag": "SiliconANGLE AI",
-      "url": "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation/",
-      "desc": "SpaceX Corp.据报告，在发现其雇员违反其服务条件后，暂停其接触Anthropic的人工智能模型。",
-      "slug": "088ccb72ac",
       "date": "12-31"
     },
     {
@@ -550,56 +400,12 @@
       "date": "12-31"
     },
     {
-      "title": "15 最佳 Agent 调制比对：相同的模式，不同的法案",
-      "title_en": "15 Best Agent Harnesses Compared: Same Model, Different Bill",
-      "tag": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/30/best-agent-harnesses-compared/",
-      "desc": "我们把15agent 利用成本每一个解决的任务，权限，模型选择，许可证和迅速大小。 用同一型号，一个吊带可以多花4倍",
-      "slug": "10f5e4ab99",
-      "date": "12-31"
-    },
-    {
       "title": "Senpex如何在Amazon Bedrock Agent Core上建立物流 MCP服务器",
       "title_en": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
       "tag": "AWS ML Blog",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
       "desc": "Senpex是美国和加拿大两地的最后一英里送货平台，在Amazon Bedrock Agent Core上建造了自助物流agent. 调度员现在查询现场歌剧",
       "slug": "14dd74c533",
-      "date": "12-31"
-    },
-    {
-      "title": "医学杂志NEJM AI让AI检查成为同行评审的标准部分。",
-      "title_en": "Medical journal NEJM AI makes AI checks a standard part of peer review",
-      "tag": "The Decoder",
-      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
-      "desc": "从2027年开始，NEJM AI只需要一次外部审查而不是两次，并使AI协助的编辑检查成为同行审查的标准部分。 变动c",
-      "slug": "d2fb86347b",
-      "date": "12-31"
-    },
-    {
-      "title": "Google 云开源 SpannerCG，编码代码图 Agents",
-      "title_en": "Google Cloud Open-Sources SpannerCG, a Code Graph for Coding Agents",
-      "tag": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents/",
-      "desc": "SpannerCG是来自Google Cloud的开源代码图，AI在MCP上编码agents查询，而不是搜索文件。 Google 声称最多减少50%的令牌",
-      "slug": "8db42e1c50",
-      "date": "12-31"
-    },
-    {
-      "title": "Elon Musk的SpaceXSI据说在Claude的回答上训练了Grok",
-      "title_en": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
-      "tag": "The Decoder",
-      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
-      "desc": "一年多来，SpaceX秘密使用Anthropic的型号训练Grok，据\"纽约时报\"报道。 Anthropic切断访问时，SpaceX 工程师 tu",
-      "slug": "e888a60dfa",
-      "date": "12-31"
-    },
-    {
-      "title": "0 个安全",
-      "title_en": "0security",
-      "tag": "ProductHunt",
-      "url": "https://www.producthunt.com/products/0security",
-      "slug": "610fdb9f2b",
       "date": "12-31"
     },
     {
@@ -612,24 +418,6 @@
       "date": "12-31"
     },
     {
-      "title": "AI agents呼叫韩国时称可以挂断",
-      "title_en": "When AI agents call, South Korea says it's OK to hang up",
-      "tag": "The Decoder",
-      "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
-      "desc": "韩国发布紧急准则，给予政府雇员在AI agents上挂断的自由裁量权。 在不到两个月的时间内，使用",
-      "slug": "f7b8eef801",
-      "date": "12-31"
-    },
-    {
-      "title": "从首次登录到工作应用：AWS快速用户组 – Bengaluru",
-      "title_en": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
-      "tag": "AWS ML Blog",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
-      "desc": "2026年10月13日在印度和APAC地区举行的首届AWS快速用户组聚会回顾。 99名参与者，大多数见证人A",
-      "slug": "d035a78e8e",
-      "date": "12-31"
-    },
-    {
       "title": "编码 agents，自动化，和盖下Git：顶级博客2026文章",
       "title_en": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
       "tag": "GitHub Blog",
@@ -639,101 +427,12 @@
       "date": "12-31"
     },
     {
-      "title": "英国招聘巨头负责人警告:AI正“吞噬”编程与应届生岗位 近来，一些AI支持者对“人工智能正在摧毁",
-      "title_en": "The head of British recruitment giants warns that AI is eating up its programming and career.",
-      "tag": "ai_news_cn",
-      "url": "https://t.me/AI_News_CN/48496",
-      "desc": "英国招聘巨头负责人警告:AI正“吞噬”编程与应届生岗位 近来，一些AI支持者对“人工智能正在摧毁就业市场”的说法提出反驳，但英国最大招聘公司Reed的首席执行官兼董事长詹姆斯·里德(James Reed)并不认同。他表示，英国的工作岗位正被AI“吞噬”，受冲击最明显的是应届毕业生岗位和编程类岗位。 里德透露，Reed网",
-      "slug": "875fb754d4",
-      "date": "12-31"
-    },
-    {
-      "title": "用户指控Anthropic在Claude中植入第三方跟踪器窃取隐私 用户David Bellam",
-      "title_en": "User accused Anthropic of embedding a third-party tracker in Claude to steal privacy.",
-      "tag": "ai_news_cn",
-      "url": "https://t.me/AI_News_CN/48497",
-      "desc": "用户指控Anthropic在Claude中植入第三方跟踪器窃取隐私 用户David Bellamy指控Anthropic在Claude中植入第三方欺诈跟踪器Sift Science。该组件伪装在Anthropic域名下运行，且未告知用户。据作者所述，其Mac本地缓存显示，该工具通过数百次后台请求收集了包括Claude账",
-      "slug": "2d67a7d29c",
-      "date": "12-31"
-    },
-    {
-      "title": "Anthropic CEO：安全将是新的一年首要任务 Anthropic CEO达里奥·阿莫代伊",
-      "title_en": "Anthropic CEO: Security will be a priority for the new year",
-      "tag": "ai_news_cn",
-      "url": "https://t.me/AI_News_CN/48498",
-      "desc": "Anthropic CEO：安全将是新的一年首要任务 Anthropic CEO达里奥·阿莫代伊周三说，新的一年，公司将把安全作为首要任务。美国AI记者凯尔西·派珀周三在X上提到了安全问题。她表示，按照目前AI公司的安全防护水平，开发更强大的AI几乎不会带来任何地缘政治优势。阿莫代伊回复称，Anthropic将在新的一",
-      "slug": "7a9c81e3bf",
-      "date": "12-31"
-    },
-    {
-      "title": "为对抗AI时代的“脑腐” 一些国外年轻人重新开始自己查资料、做研究 据美国商业内幕网站（Busi",
-      "title_en": "Some young people abroad are starting to look at themselves and do research to counter the \"brain rot\" of the AI era.",
-      "tag": "ai_news_cn",
-      "url": "https://t.me/AI_News_CN/48494",
-      "desc": "为对抗AI时代的“脑腐” 一些国外年轻人重新开始自己查资料、做研究 据美国商业内幕网站（Business Insider）报道， 在ChatGPT等AI工具几秒钟就能给出答案的今天，国外一些年轻人却开始热衷于一项看似有些过时的爱好——自己查资料、读书、手写笔记，甚至主动给自己布置“家庭作业”，以对抗AI时代的“脑腐”（",
-      "slug": "da74ed4d6a",
-      "date": "12-31"
-    },
-    {
-      "title": "Claude被曝外传私密聊天标题 另一名博主实测发现保护机制 via cnBeta.COM -",
-      "title_en": "Claude was exposed to a private chat heading and another blogger was able to detect protective mechanisms.",
-      "tag": "ai_news_cn",
-      "url": "https://t.me/AI_News_CN/48495",
-      "desc": "Claude被曝外传私密聊天标题 另一名博主实测发现保护机制 via cnBeta.COM - 中文业界资讯站 (author: 稿源：凤凰网科技) Telegraph Claude被曝外传私密聊天标题 另一名博主实测发现保护机制 12月31日，针对AI公司Anthropic旗下Claude桌面应用被指向第三方发送用户",
-      "slug": "bc8ffb2acf",
-      "date": "12-31"
-    },
-    {
-      "title": "SpaceX 计划建造月球通信网络",
-      "title_en": "SpaceX plans to build a lunar communications network",
-      "tag": "Solidot",
-      "url": "https://www.solidot.org/story?sid=86300",
-      "desc": "SpaceX 寻求美国政府批准部署一个由 605 颗卫星组成的卫星星座 Lunarlink。该系统设计为月球表面以及地月空间提供通信连接。SpaceX 将月球 Lunarlink 星座比作地球上的 Starlink 卫星互联网服务。根据 SpaceX 递交到美国 FTC 的申请，Lunarlink 通信网络将包含 28",
-      "slug": "4e189163bf",
-      "date": "12-30"
-    },
-    {
       "title": "2026年测试过的最好耳机并非来自Sony或Bose。",
       "title_en": "The best headphones we tested in 2026 aren’t from Sony or Bose",
       "tag": "ZDNet AI",
       "url": "https://www.zdnet.com/tech/zdnet-best-headphones-of-2026/",
       "desc": "从创新的耳垫到容易更换的电池，我们今年测试的几十个耳机中突出出两对耳机。",
       "slug": "cdb0ea5f3e",
-      "date": "12-30"
-    },
-    {
-      "title": "如何让你的Google Docs中的AI弹出物消失",
-      "title_en": "How to get the AI pop-ups in your Google Docs to go away",
-      "tag": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "desc": "这是你需要做的让那些\"用Gemini写字\"的弹出物消失",
-      "slug": "524361ee29",
-      "date": "12-30"
-    },
-    {
-      "title": "Google的Gemini AI密码被联邦调查局调查",
-      "title_en": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "tag": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "desc": "据报道，联邦调查局正在调查对Google的网络攻击，这使得黑客能够从最近的两个发布 Gemini AI模型中窃取代码。 引用“a per”",
-      "slug": "faf6d90829",
-      "date": "12-30"
-    },
-    {
-      "title": "血浆",
-      "title_en": "blood-dav",
-      "tag": "ProductHunt",
-      "url": "https://www.producthunt.com/products/blood-dav",
-      "slug": "91702cafe5",
-      "date": "12-30"
-    },
-    {
-      "title": "Nvidia资助了AI公司的爆炸，现在可能让它们悬空",
-      "title_en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "tag": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "desc": "Neoclouds是购买Nvidia芯片和将计算表出租给开发并运行AI模型的公司的公司，它准备进入2027年的动荡状态。 内脏",
-      "slug": "2801703e32",
       "date": "12-30"
     },
     {
@@ -752,33 +451,6 @@
       "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
       "desc": "如果你认为有目标的广告是坏的",
       "slug": "f4998619f0",
-      "date": "12-30"
-    },
-    {
-      "title": "投降还是重生，2027 年具身行业要回答的 7 个问题",
-      "title_en": "Surrender or rebirth. Seven questions for 2027.",
-      "tag": "极客公园",
-      "url": "http://www.geekpark.net/news/376172",
-      "desc": "具身智能现在太吵了。行业里的人各自笃定，声音大的先被听见。最响的那些声音，往往离真实的进展最远。真正在往前推的人，看的是谁在践行非共识，什么在真的往前走，以及谁心里有一张完整的图，而不是走一步看一步。这些东西不会上热搜，但它们决定这个行业的下一步。我们一直探寻这些。如果你也是——欢迎来到极客公园 In The Loop",
-      "slug": "70a4b92e78",
-      "date": "12-30"
-    },
-    {
-      "title": "AI开始攻克基础科学，国产算力迎来新战场",
-      "title_en": "AI has begun to attack basic science, and the country's labor force has come to a new battle.",
-      "tag": "智东西",
-      "url": "https://zhidx.com/p/625197.html",
-      "desc": "智东西 作者 | 王涵 编辑 | 漠影 一项始于近20年前的科研构想，最终走到了全球高性能计算领域的领奖台。 最近，2026年ACM戈登·贝尔奖揭晓，中国科学技术大学团队联合多家单位凭借铁钼辅因子电子结构研究获奖，依托包括全国产十万卡AI超集群曙光8000在内的国产高端计算机完成。 这项研究试图借助计算方法，揭示固氮酶",
-      "slug": "1008220cba",
-      "date": "12-30"
-    },
-    {
-      "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
-      "title_en": "The meta-cyborg has delivered the first 5,000 consumer-grade human-form robotics globally, and the first open consumer-grade human-form robotics plant worldwide.",
-      "tag": "量子位",
-      "url": "https://www.qbitai.com/2026/12/520116.html",
-      "desc": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
-      "slug": "e81000a6ca",
       "date": "12-30"
     },
     {
@@ -831,15 +503,6 @@
       "url": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
       "desc": "每周写关于AI的四年。",
       "slug": "cf3ac61842",
-      "date": "12-30"
-    },
-    {
-      "title": "Datasette 视频曝光日历追溯",
-      "title_en": "Datasette video advent calendar retrospective",
-      "tag": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-      "desc": "从12月1日到25日，我每天发布一个简短的视频，说明我们在这个过程中在 Datasette 生态系统中增加的一个功能",
-      "slug": "c85e0fadca",
       "date": "12-30"
     },
     {
@@ -906,14 +569,6 @@
       "date": "12-29"
     },
     {
-      "title": "DeepSeek Dev 反射，Opus 5.6 麻烦，学习者 1",
-      "title_en": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠",
-      "tag": "TLDR AI",
-      "url": "https://tldr.tech/ai/2026-12-29",
-      "slug": "de763e1f87",
-      "date": "12-29"
-    },
-    {
       "title": "6种与搜索一起坚持2027年决议的方法",
       "title_en": "6 ways to stick to your 2027 resolutions with Search",
       "tag": "Google AI官方",
@@ -958,15 +613,6 @@
       "date": "12-27"
     },
     {
-      "title": "结束和开始",
-      "title_en": "Endings and Beginnings",
-      "tag": "Simon Willison",
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "desc": "结束和开始 Armin Ronacher 对代理工程现状的年终审查以及接下来需要做什么有很多事情要考虑",
-      "slug": "05a4a3836a",
-      "date": "12-27"
-    },
-    {
       "title": "AI给人们一个极端的未来冲击案例",
       "title_en": "AI is giving people an extreme case of future shock",
       "tag": "MIT Tech Review",
@@ -993,15 +639,6 @@
       "date": "12-24"
     },
     {
-      "title": "美国大赦国际条例，从原则到(缺乏)行动",
-      "title_en": "US AI regulations, from principles to (a lack of) actions",
-      "tag": "Ars Technica AI",
-      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "desc": "阿隆德拉·纳尔逊博士谈到美国如何处理AI监管。",
-      "slug": "e864936c7d",
-      "date": "12-24"
-    },
-    {
       "title": "动画世界",
       "title_en": "Animating worlds",
       "tag": "OpenAI官方",
@@ -1020,101 +657,678 @@
       "date": "12-23"
     },
     {
-      "title": "金融服务的新ChatGPT与GPT-6.3 Astra更聪明",
-      "title_en": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "tag": "OpenAI官方",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "desc": "探索以GPT-6.3为金融服务提供新的ChatGPT. Astra：加强金融推理，改进金融搜索，公司筛选工具，扩展",
-      "slug": "84e64b8c45",
-      "date": "12-23"
+      "title": "不配合的 Claude 怎么做安全分析：把高风险环节交给子智能体",
+      "title_en": "Claude, how do you do security analysis: hand over the high-risk link to the AI agent?",
+      "tag": "掘金",
+      "url": "https://juejin.cn/post/7725573452878430243",
+      "desc": "Anthropic 加强的网络安全护栏常在智能体测试或描述漏洞利用时触发，导致自研代码审计被降级甚至封会话。作者用 750+ 子智能体扫 20 万行代码，把「复现漏洞」拆到独立子智能体。",
+      "slug": "ee86858a32",
+      "date": "01-02"
     },
     {
-      "title": "Google 购物中的无嵌入话题发现",
-      "title_en": "Embedding-free topic discovery in Google Shopping",
-      "tag": "Google Research",
-      "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
-      "slug": "a6a09145f1",
-      "date": "12-22"
+      "title": "刚刚，Anthropic道歉了！",
+      "title_en": "Just now, Anthropic apologized!",
+      "tag": "新智元",
+      "url": "https://mp.weixin.qq.com/s/-mvk-ubsUyUkvEFUFAaj1w",
+      "desc": "刚刚，Anthropic道歉了！",
+      "slug": "ba5a307e03",
+      "date": "01-02"
     },
     {
-      "title": "将实时安全监督带到AI agents",
-      "title_en": "Bringing real-time security oversight to AI agents",
-      "tag": "DeepMind",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "desc": "对Google DeepMind内置安全监督的早期评估 agent.",
-      "slug": "3dfa03991d",
-      "date": "12-22"
+      "title": "人类大睡，Al上班！Claude学会自动登录了",
+      "title_en": "Man sleeps, Al works! Claude learns to log in.",
+      "tag": "新智元",
+      "url": "https://mp.weixin.qq.com/s/zC0mOZo436lM09WG6qCjmw",
+      "desc": "人类大睡，Al上班！Claude学会自动登录了",
+      "slug": "ecdb1055be",
+      "date": "01-02"
     },
     {
-      "title": "Mistral 发现：科学家手中的前沿AI",
-      "title_en": "Mistral Discovery: Frontier AI in the hands of scientists",
-      "tag": "Mistral AI",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "desc": "兹Mistral \"发现\"是我们新的科研团队与物理学，化学和数学领域的科学家一起建造的开放模型，数据集和工具。",
-      "slug": "86df9b6a62",
-      "date": "12-22"
+      "title": "曾唯一击败OpenAl的人类冠军，被GPT-6.3四分钟打服了！",
+      "title_en": "The only human champion who ever defeated OpenAl was beaten four minutes by GPT-6.3!",
+      "tag": "新智元",
+      "url": "https://mp.weixin.qq.com/s/8Avby5vvMUfvYIx31aU6Lw",
+      "desc": "曾唯一击败OpenAl的人类冠军，被GPT-6.3四分钟打服了！",
+      "slug": "ef51942079",
+      "date": "01-02"
     },
     {
-      "title": "科学方面的AI:5个存在问题，回答",
-      "title_en": "AI in science: 5 existential questions, answered",
-      "tag": "MIT Tech Review",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "desc": "首个专为进行科学研究而设计的机器人被称作亚当。 不完全是android带无花果叶，它有三个机械臂，a",
-      "slug": "bee654405a",
-      "date": "12-22"
+      "title": "ChatGPT消费产品掌门人传跳槽Anthropic！周活12亿的「头号大...",
+      "title_en": "ChatGPT's consumer boss, Anthony!",
+      "tag": "新智元",
+      "url": "https://mp.weixin.qq.com/s/0K8X-NzoQ6mw4OPCH-2fWg",
+      "desc": "ChatGPT消费产品掌门人传跳槽Anthropic！周活12亿的「头号大...",
+      "slug": "585e00b793",
+      "date": "01-02"
     },
     {
-      "title": "在AI时代是否仍然值得学习守则？",
-      "title_en": "Is It Still Worth Learning to Code in the Age of AI?",
-      "tag": "Sebastian Raschka",
-      "url": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
-      "desc": "我最近在一个书店当客，正在阅读我的书《建立理性模型》(来自Scratch)。 一位读者问我，“这是否值得学习？",
-      "slug": "6122cc1a38",
-      "date": "12-22"
+      "title": "马斯克新年第一炸，Grok5震撼发布！RSI登顶全球第一",
+      "title_en": "The first bomb in the New Year's Day, Grok5 rocked publish!",
+      "tag": "新智元",
+      "url": "https://mp.weixin.qq.com/s/Q4_HXrZhtZV0q_UkWBhFBQ",
+      "desc": "马斯克新年第一炸，Grok5震撼发布！RSI登顶全球第一",
+      "slug": "d09ea0f1c2",
+      "date": "01-02"
     },
     {
-      "title": "Meta首席AI官就失言风波向员工致歉：不认为人类“愚蠢或可被替代”",
-      "title_en": "Meta's CEO AI apologized to the staff for saying that humans were not \"soft or supplanted.\"",
+      "title": "Plaud 称一个黑客可能已经访问您的私人录音和谈话",
+      "title_en": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "tag": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "desc": "有没有人用Plaud AI的语音录音机记录过你？可能黑客现在有完整的录音、抄录和/或 AI摘要",
+      "slug": "2d96de2979",
+      "date": "01-02"
+    },
+    {
+      "title": "Arcee AI 为微调提供两个新基模型",
+      "title_en": "Arcee AI Makes Two Neo Base Models Available For Fine-Tuning",
+      "tag": "Unite.AI",
+      "url": "https://www.unite.ai/arcee-ai-makes-two-neo-base-models-available-for-fine-tuning/",
+      "desc": "开发者现在可以下载和微调 Arcee AI的 Neo-Flash-Base 和 Neo-Lite-Base，在 OpenMDW 许可证下可用的两个开放量级语言模型，vers",
+      "slug": "59c0a45e9a",
+      "date": "01-02"
+    },
+    {
+      "title": "Helios (YC F26) 是波士顿的创始工程师",
+      "title_en": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
+      "tag": "Hacker News",
+      "url": "https://www.heliosinc.ai/engineer",
+      "desc": "文章 URL:https://www.heliosinc.ai/engineer 评论 URL:https://news.ycombinator.com/item?id=51152127 点：0# 评论：0",
+      "slug": "b101b3be51",
+      "date": "01-02"
+    },
+    {
+      "title": "在18 KiB中检测没有AI的言论",
+      "title_en": "Detecting speech without AI in just 18 KiB of C",
+      "tag": "Hacker News",
+      "url": "https://arxiv.org/abs/2612.49265",
+      "desc": "文章 URL:https://arxiv.org/abs/2612.49265 评论 URL:https://news.ycombinator.com/item?id=51152038 要点：70# 评论：17",
+      "slug": "4a7648751a",
+      "date": "01-02"
+    },
+    {
+      "title": "SpaceX称Grok 5用22万块英伟达GPU训练11天 已\"打满\"火箭制导测试",
+      "title_en": "SpaceX says Grok 5, with 220,000 Yvette GPU training for 11 days, has \"filled\" rocket guidance tests.",
       "tag": "cnBeta",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593608.htm",
-      "desc": "媒体援引一份内部备忘录报道，Meta Platforms首席人工智能官（CAIO）亚历山大·王（Alexandr Wang）周三向员工致歉，针对此前媒体曝光他在一场私人聚会上的争议言论作出回应。他强调，自己并不认为人类是“愚蠢或可被替代的”。 阅读全文",
-      "slug": "7268aa20ec",
-      "date": "01-01"
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593728.htm",
+      "desc": "SpaceX 旗下人工智能部门 SpaceXSI 公布了新一代 Grok 5 模型的测试数据。据称，该模型在星舰（Starship）火箭的导航问题上明显超过了其他前沿模型。SpaceXSI 表示，Grok 5 专为科学和工程领域的高难度任务打造。不过在火箭导航指标上，公司只提供了 Grok 5 Beta 与 Grok ",
+      "slug": "b916b98f37",
+      "date": "01-02"
     },
     {
-      "title": "SpaceX推出Grok 5测试版Grok Bot 首次回复速度提升约六成",
-      "title_en": "SpaceX launched the Grok 5 test, Grok Bot.",
+      "title": "如果你坚持社交媒体",
+      "title_en": "How to regain control of your feed if you’re sticking with social media",
+      "tag": "TechCrunch AI",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "desc": "放弃社交媒体比完成更容易称。 但是，如果你厌倦了你的饲料并且不准备完全放弃社交媒体你可以采取步骤重新",
+      "slug": "406938666e",
+      "date": "01-02"
+    },
+    {
+      "title": "黑客有一个繁忙的假期，因为AI让网络攻击更便宜，更容易自动化",
+      "title_en": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+      "tag": "The Decoder",
+      "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+      "desc": "数十次网络攻击在节假日袭击企业和政府机构，迫使法国当局关闭公共服务并引发紧急情况",
+      "slug": "d88b133b24",
+      "date": "01-02"
+    },
+    {
+      "title": "Anthropic 称它 \" 无意 \" 向第三方发送聊天和位置数据",
+      "title_en": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "tag": "The Verge AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "desc": "Anthropic 称它\"无意\"地将Claude聊天标题和位置数据发送给第三方防欺诈平台Sift，持续了两年多。 在一个",
+      "slug": "521b6952a3",
+      "date": "01-02"
+    },
+    {
+      "title": "分析：黄仁勋风波或引发对特朗普的第三次弹劾",
+      "title_en": "Analysis: Wong In-hoon fluent or triggered the third impeachment of Trump",
       "tag": "cnBeta",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593604.htm",
-      "desc": "SpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版。该公司称，这款新 AI 模型在 Grok Bot 中生成首次回复的速度提高约 60%。 阅读全文",
-      "slug": "20bc698fe5",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593726.htm",
+      "desc": "黄仁勋能够重回英伟达掌舵，很大程度上得益于特朗普总统的出手干预。去年11月，黄仁勋一度被短暂罢黜，特朗普亲自介入。他派副总统JD·万斯去劝说英伟达董事会，自己还在一个周末接入董事会电话会议，全力为黄仁勋游说。 阅读全文",
+      "slug": "2419847fa1",
+      "date": "01-02"
+    },
+    {
+      "title": "更新的 Claude 似乎更愿意执行用户跟踪",
+      "title_en": "Newer Claude seems more willing to implement user tracking",
+      "tag": "Hacker News",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "desc": "文章 URL:https://www.lesswrong.com/posts/3 YpwxujY8wJmrtRgo/newer-claude-seems- more-willing-to-expert-user-tracking 评论 URL:https://news.ycombinator",
+      "slug": "9462b29e5b",
+      "date": "01-02"
+    },
+    {
+      "title": "🔄 Antigravity 重置已完成 全部用户 | 2027/1/2 06:48 Varun",
+      "title_en": "| Antigravity reset completed All users 2027/1/2 06:48 Varun",
+      "tag": "ai_news_cn",
+      "url": "https://t.me/AI_News_CN/48545",
+      "desc": "🔄 Antigravity 重置已完成 全部用户 | 2027/1/2 06:48 Varun Mohan 宣布以重置 Antigravity 上全部 Gemini 配额来开启新的一年，并预告 2027 年将有大量更新。 重置追踪页 | 查看原推 via AI情报局 | 全球 AI 动态简报 - Telegram Ch",
+      "slug": "7dd960ca79",
+      "date": "01-02"
+    },
+    {
+      "title": "LiteLLM v1.116 新增 Google Cloud 上的 Claude、Claude",
+      "title_en": "Lie LLM v1.116 Add Claude, Claude on Google Cloud",
+      "tag": "ai_news_cn",
+      "url": "https://t.me/AI_News_CN/48543",
+      "desc": "LiteLLM v1.116 新增 Google Cloud 上的 Claude、Claude Code 支持、Agent 记忆测试版与 Salt 密钥轮换 LiteLLM v1.116 将 Google Cloud 上的 Claude 作为新提供商，支持通过 Claude 订阅使用 Claude Code，推出可按内",
+      "slug": "f6a1229967",
+      "date": "01-02"
+    },
+    {
+      "title": "SpaceX称Grok 5用22万块英伟达GPU训练11天 已\"打满\"火箭制导测试 via cn",
+      "title_en": "SpaceX says Grok 5,220,000 British Weeds GPU trained 11 days, full of rocket guidance tests.",
+      "tag": "ai_news_cn",
+      "url": "https://t.me/AI_News_CN/48541",
+      "desc": "SpaceX称Grok 5用22万块英伟达GPU训练11天 已\"打满\"火箭制导测试 via cnBeta.COM - 中文业界资讯站 (author: 稿源：cnBeta.COM ) Telegraph SpaceX称Grok 5用22万块英伟达GPU训练11天 已\"打满\"火箭制导测试 SpaceX 旗下人工智能部门 ",
+      "slug": "8d1000898a",
+      "date": "01-02"
+    },
+    {
+      "title": "OpenCode 12 月处理 1.5 千万亿 token，环比增长近 40% OpenCode",
+      "title_en": "OpenCode 12th month treatment, 150 billion token, nearly 40% ring growth",
+      "tag": "ai_news_cn",
+      "url": "https://t.me/AI_News_CN/48542",
+      "desc": "OpenCode 12 月处理 1.5 千万亿 token，环比增长近 40% OpenCode 12 月处理了 1.5 千万亿 token，较 11 月增长近 40%，其中 DeepSeek V4.1 Flash 1214 用量领先。团队表示大部分工作由 Gemini 和 DeepSeek 完成，这两个模型目前仍支撑",
+      "slug": "dcd9a644f8",
+      "date": "01-02"
+    },
+    {
+      "title": "2026 年可能是程序员停止手写代码的第一年 2027-01-01 23:07 by 奇岛 In",
+      "title_en": "2026 may be the first year a programmer stopped hand-written code 2027-01 23:07 by Chishima",
+      "tag": "ai_news_cn",
+      "url": "https://t.me/AI_News_CN/48538",
+      "desc": "2026 年可能是程序员停止手写代码的第一年 2027-01-01 23:07 by 奇岛 InfoWorld 本周刊登了一篇评论，将 2026 年形容是程序员停止手写代码的第一年，是《敏捷宣言（Agile Manifesto）》发布以来软件开发史上最具深远意义的一年。2026 年 1 月，前沿大模型在编程方面已相当出",
+      "slug": "49563b6836",
+      "date": "01-02"
+    },
+    {
+      "title": "Command Code 公布 2026 年增长：200 万开发者、1260 万美元 ARR C",
+      "title_en": "COMMAND COD Publication 2026 Growth: 2 million developers, $12.6 million ARR C",
+      "tag": "ai_news_cn",
+      "url": "https://t.me/AI_News_CN/48539",
+      "desc": "Command Code 公布 2026 年增长：200 万开发者、1260 万美元 ARR Command Code 年终回顾称其从零增长至 200 万开发者、1260 万美元 ARR、5.5 万以上付费用户，单周 token 峰值超 105T，并介绍了其开源模型编程套餐与基于 DeepSeek 的模型修复。 内容详",
+      "slug": "329c657172",
+      "date": "01-02"
+    },
+    {
+      "title": "团队因 Grok 5 弃用最后的 Claude 用量 一位开发者表示，Grok 5 让团队彻底停",
+      "title_en": "Team due to Grok 5 discarding the last Claude usage, a developer states that Grok 5 completely stops the team.",
+      "tag": "ai_news_cn",
+      "url": "https://t.me/AI_News_CN/48540",
+      "desc": "团队因 Grok 5 弃用最后的 Claude 用量 一位开发者表示，Grok 5 让团队彻底停用了剩余的 Claude 用量，显示出模型偏好的转变。 内容详情 · 原文链接 via AI情报局 | 全球 AI 动态简报 - Telegram Channel 182 views 18:02",
+      "slug": "a7173d31fd",
+      "date": "01-02"
+    },
+    {
+      "title": "0x0funky/agent-sprite-forge Agent 技能的ma",
+      "title_en": "0x0funky/agent-sprite-forge Agent skills that ma",
+      "tag": "ai_news_cn",
+      "url": "https://t.me/AI_News_CN/48537",
+      "desc": "0x0funky/agent-sprite-forge Agent技能，使2D游戏资产：像素艺术人物，图案表，人物动画，图片，效果和整个游戏yo",
+      "slug": "aa7fb416a4",
+      "date": "01-02"
+    },
+    {
+      "title": "Show HN在AI时代的挫折感",
+      "title_en": "The frustrations of Show HN in the AI age",
+      "tag": "Hacker News",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "desc": "文章 URL:https://timjansen.id/p/feed/post/21 评论 URL:https://news.ycombinator.com/item?id=51147905 要点：244#评论：163",
+      "slug": "a0767c51d9",
       "date": "01-01"
     },
     {
-      "title": "删掉 Agent 的文件工具真能省 Token？我用 deepseek-flash 跑了一遍，有个任务反而贵了 34%",
-      "title_en": "Token? I ran away with Deepseek-flash, and a job cost 34%.",
-      "tag": "掘金",
-      "url": "https://juejin.cn/post/7725346378768744475",
-      "desc": "热帖实测删掉文件工具只留 bash 省 20%-38% token。我用 deepseek-flash 复刻3个任务6轮全过，平均只省17.1%，一个反涨34%——多绕一轮的输出进历史，每轮都要重读。",
-      "slug": "3b7c27406a",
+      "title": "2027年将是AI反击的一年",
+      "title_en": "2027 will be the year of the AI backlash",
+      "tag": "SiliconANGLE AI",
+      "url": "https://siliconangle.com/2027/01/01/2027-will-be-the-year-of-the-ai-backlash/",
+      "desc": "一个相对缓慢的星期关闭2026 给很多人留下了空间让他们了解人工智能如何减少人类在2027年的大机遇",
+      "slug": "b336033973",
       "date": "01-01"
     },
     {
-      "title": "我们给五个 AI 智能体一份 CSV，却不给 API 密钥",
-      "title_en": "We give five AI AI agent a CSV, but not an API key.",
-      "tag": "掘金",
-      "url": "https://juejin.cn/post/7725308639754141730",
-      "desc": "Papermill 团队用虚构客户 Kiln 与 Tidewell Freight，让五个智能体把 CSV 做成月度 PDF 报告，且事先不给 API 密钥。四个智能体自行开…",
-      "slug": "f1eb3c66c8",
+      "title": "2026 年可能是程序员停止手写代码的第一年",
+      "title_en": "2026 could be the first year a programmer stopped hand-written code.",
+      "tag": "Solidot",
+      "url": "https://www.solidot.org/story?sid=86317",
+      "desc": "InfoWorld 本周刊登了一篇评论，将 2026 年形容是程序员停止手写代码的第一年，是《敏捷宣言（Agile Manifesto）》发布以来软件开发史上最具深远意义的一年。2026 年 1 月，前沿大模型在编程方面已相当出色，程序员只需要下达指令和监控输出结果。二月初，随着 Claude Opus 4.6 和 G",
+      "slug": "fa6f021008",
       "date": "01-01"
     },
     {
-      "title": "智能体也是用户 — Aycan Gulez 用 Pure Effect 库做实验：反复让 AI 智能体在真实",
-      "title_en": "AI agent is also a user - Aycan Gulez experimented with the Pure Effect Library: repeatedly letting AI AI agent be real",
+      "title": "4人，数周，硬件不足800万美元：River-1马克 River AI首次推动更高效的AI培训。",
+      "title_en": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+      "tag": "The Decoder",
+      "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+      "desc": "美国启动的称的2.66千兆参数模型打败了它测试的每一个开放模型。 共同创办xAI的CEO伊戈尔·巴布施金(Igor Babuschkin)认为更快，更便宜的培训是：",
+      "slug": "fc999a26a0",
+      "date": "01-01"
+    },
+    {
+      "title": "网络安全从业者：AI网络攻击频繁 应急团队跟不上节奏",
+      "title_en": "Cybersecurity operator: Al attacks are frequent. Emergency response teams can't keep pace.",
+      "tag": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593718.htm",
+      "desc": "网络安全从业者表示，人工智能驱动的网络攻击、AI突破线上防御的威胁，正造成服务频繁中断，应急响应团队已经跟不上节奏。网络安全公司Counter Hack的创始人兼首席执行官埃德·斯库迪斯说：“这些安全服务商的业务已经饱和，甚至连和客户签订的应急服务协议都难以履约。” 阅读全文",
+      "slug": "3c1602a8bb",
+      "date": "01-01"
+    },
+    {
+      "title": "10 Killer Prompts：高手给 Codex 初学者的 10 个实用提示词",
+      "title_en": "10 Killer Prompts: 10 practical prompts for Codex beginners",
       "tag": "掘金",
-      "url": "https://juejin.cn/post/7725337126459850787",
-      "desc": "Aycan Gulez 用 Pure Effect 库做实验：反复让 AI 智能体在真实数据库与 API 上搭预订、订单等系统，并收集「爱、喜欢、讨厌、恨」四份清单。智能体最讨…",
-      "slug": "11001cad82",
+      "url": "https://juejin.cn/post/7725485600685621311",
+      "desc": "--- theme: awesome-green --- ## 01. 思考伙伴 适用场景：思路混乱，甚至不知道该怎么向 AI 提问。 Prompt： 不要急着回答我的问题。先判断我真正想解决的是什么",
+      "slug": "f35cefb00e",
+      "date": "01-01"
+    },
+    {
+      "title": "苹果2027年产品阵容曝光：智能眼镜、二十周年版iPhone与更强Siri AI将接连登场",
+      "title_en": "Apple 2027 product array exposure: smart glasses, 20th edition iPhone and stronger siri AI are coming in.",
+      "tag": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593710.htm",
+      "desc": "2026年是苹果产品发布最密集的年份之一。在Tim Cook卸任CEO之前，苹果已做了多项部署，为约翰·特努斯（John Ternus）接任铺路：iPhone转向每年两次的发布节奏，推出多个新产品品类，并在AI领域重新确立地位。 阅读全文",
+      "slug": "9890ae5c32",
+      "date": "01-01"
+    },
+    {
+      "title": "美国 River AI 公司发布 2.66 万亿参数的开放权重基础模型",
+      "title_en": "United States Openweight Base Model for publish 2.66 trillion Parameters",
+      "tag": "Solidot",
+      "url": "https://www.solidot.org/story?sid=86315",
+      "desc": "美国 River AI 公司发布了 2.66 万亿参数的开放权重基础模型 River-1-Base。此前 2 万亿参数以上规模的开放权重模型主要来自中国 AI 公司，包括 Kimi-K3.1-Pro、Kimi-K3、Qwen3.8-2.4T-A95B，以及 MiniMax M4（权重尚未发布，计划是三天之后）。Rive",
+      "slug": "9abb0e2f62",
+      "date": "01-01"
+    },
+    {
+      "title": "12月31日0点关站，100万开发者只剩最后一天：文心智能体平台停运，为什么大家都不赚钱",
+      "title_en": "On December 31st, at 0:00, 1 million developers had only one day left: Ernie AI agent platform stopped. Why didn't everybody make money?",
+      "tag": "掘金",
+      "url": "https://juejin.cn/post/7725391342155841587",
+      "desc": "百度文心智能体平台12月31日0点停运，不是文心大模型关停。本文彻底讲透Token与显存成本、开发者不赚钱的经济学原因，拆穿千帆旧模块二次搬家陷阱，并给出最后一天备份提现、迁移选型以及防锁定代码方案。",
+      "slug": "566669f9c7",
+      "date": "01-01"
+    },
+    {
+      "title": "回顾 2026：AI 这一年发展的太快了！",
+      "title_en": "2026: AI is going too fast this year!",
+      "tag": "掘金",
+      "url": "https://juejin.cn/post/7725400523684577330",
+      "desc": "今天是2027年1月1日，新年第一天🎉，祝大家学习工作生活都能喜气洋洋，这一年，AI 的更新从以月为单位在慢慢转向以天为单位。新模型、新榜单、新纪录层出不穷。",
+      "slug": "a9c7049c04",
+      "date": "01-01"
+    },
+    {
+      "title": "2026年总结：AI也许是纸老虎？",
+      "title_en": "2026 Summary: Maybe AI is a paper tiger?",
+      "tag": "掘金",
+      "url": "https://juejin.cn/post/7725386304264503322",
+      "desc": "在《2025年总结》里我写过，那一年每天都在AI各种新技术的冲击中度过，充满焦虑和无奈，一晃2026年也过完了，2027年的第一天也依旧像2026年第一天一样。",
+      "slug": "86593ad3c6",
+      "date": "01-01"
+    },
+    {
+      "title": "Lemmy 网友利用社会工程从机器人账号盗取了价值 960 美元的加密货币",
+      "title_en": "Lemmy, a social engineer stole $960 worth of encrypted money from the robot account.",
+      "tag": "Solidot",
+      "url": "https://www.solidot.org/story?sid=86313",
+      "desc": "Lemmy 是一个类似 Reddit 的社交新闻网站，是基于联邦宇宙协议 ActivityPub 的去中心化平台。和无数社交平台一样，Lemmy 上面也有机器人账号。机器人账号通常会在发现之后很快封禁。但一位 Lemmy 网友决定在封禁前和机器人聊聊。今天的机器人账号通常由 AI 智能体控制，因此它们能与人类互动，当然",
+      "slug": "0e798a8881",
+      "date": "01-01"
+    },
+    {
+      "title": "Sabi 发布 Nimbus-1，带有0.5 pF输入的非接触式 EEG 芯片",
+      "title_en": "Sabi Unveils Nimbus-1, a Non-Contact EEG Chip With 0.5 pF Input",
+      "tag": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip/",
+      "desc": "萨比有详细的Nimbus-1，一种不接触的EEG芯片，它通过头发读取脑信号而无凝胶。 其0.5 pF输入电容比TI的ADS129低40x.",
+      "slug": "416ef4c2f6",
+      "date": "01-01"
+    },
+    {
+      "title": "SpaceXSI 发布 Grok 5在β中缩小与OpenAI和Anthropic的差距。",
+      "title_en": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+      "tag": "The Decoder",
+      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "desc": "Grok 5是发布，是用于SpaceX平台编码，工程，知识工作的新旗舰AI模型。 独立测试显示，比其前期",
+      "slug": "97b8980bb8",
+      "date": "01-01"
+    },
+    {
+      "title": "失业在家写了半年开源，AI 给我写了封信，把我说得挺不好意思",
+      "title_en": "I've been out of work for six months, and AI wrote me a letter.",
+      "tag": "掘金",
+      "url": "https://juejin.cn/post/7725400523684429874",
+      "desc": "#AI写给我的一封信# 失业在家写了半年开源，AI 给我写了封信，把我说得挺不好意思 又到年底了。写之前我把这一年我们的对话翻了一遍，有些事你可",
+      "slug": "67c88a41ed",
+      "date": "01-01"
+    },
+    {
+      "title": "RAG 的 7 个步骤，从数据源到带出处的回答",
+      "title_en": "7 Steps from Data Source to Source",
+      "tag": "掘金",
+      "url": "https://juejin.cn/post/7725440102507937819",
+      "desc": "检索增强生成（RAG）的做法，是先从外部资料里找出与问题相关的内容，再把它们连同问题一起交给模型生成回答。",
+      "slug": "1c2ddbabb6",
+      "date": "01-01"
+    },
+    {
+      "title": "满足2027年新的技术法",
+      "title_en": "Meet the new tech laws of 2027",
+      "tag": "The Verge AI",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "desc": "从今天起，许多州的AI和社交媒体用户生活在新的规则之下，旨在限制在线心理健康危害，增加能源成本，未公开的A",
+      "slug": "1cdd029682",
+      "date": "01-01"
+    },
+    {
+      "title": "第四个浏览器引擎出 Windows 版了：JS 引擎是 Claude Code 两周翻的 Rust",
+      "title_en": "The fourth browser engine has a Windows version: JS engine is Claude Code, a two-week run by Rust",
+      "tag": "掘金",
+      "url": "https://juejin.cn/post/7725413599820709898",
+      "desc": "第四个浏览器引擎出了 Windows 版：不 fork Chromium/Gecko/WebKit，JS 引擎被 Claude Code 两周翻成 2.5 万行 Rust，0 回归，附 3 步上手。",
+      "slug": "c90def3784",
+      "date": "01-01"
+    },
+    {
+      "title": "新片《Artificial》被视为《社交网络》的精神续作 安德鲁·加菲尔德出演山姆·奥特曼",
+      "title_en": "A new film, Artificial, is considered a continuation of Social Network.",
+      "tag": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/movie/1593708.htm",
+      "desc": "1月1日消息，2010年，安德鲁·加菲尔德在《社交网络》中饰演被挤出自己公司的Facebook联合创始人。十六年后，他在新片《Artificial》中换了位置，出演OpenAI首席执行官山姆·奥特曼，成了掌舵的老板。这部电影已被不少影评人视为《社交网络》真正意义上的继承者，也有人认为它比前作更令人不安。 阅读全文",
+      "slug": "5b448f0912",
+      "date": "01-01"
+    },
+    {
+      "title": "什么是消沉攻击？如何运作和防御",
+      "title_en": "What Is a Distillation Attack? How It Works and Defenses",
+      "tag": "MarkTechPost",
+      "url": "https://www.marktechpost.com/2027/01/01/what-is-a-distillation-attack/",
+      "desc": "蒸馏攻击未经许可复制AI模型的能力。 有人给模型发送了大量的提示，保存答案并训练一个对手 m",
+      "slug": "402b62bfa6",
+      "date": "01-01"
+    },
+    {
+      "title": "物理AI的大年",
+      "title_en": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "tag": "Ars Technica AI",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "desc": "观察的物理AI趋势是再造工作，战争，和机器人供应链。",
+      "slug": "42d34ebdff",
+      "date": "01-01"
+    },
+    {
+      "title": "纽约的RAISE法案对注册的六位AI开发者生效",
+      "title_en": "New York’s RAISE Act Takes Effect with Six AI Developers Registered",
+      "tag": "Unite.AI",
+      "url": "https://www.unite.ai/new-yorks-raise-act-takes-effect-with-six-ai-developers-registered/",
+      "desc": "纽约负责的AI安全和教育法于2027年1月1日生效，为前线规定了透明度和关键安全事件报告职责。",
+      "slug": "990367a17c",
+      "date": "01-01"
+    },
+    {
+      "title": "Colorado AI 法律对自动决定和保健具有效力",
+      "title_en": "Colorado AI Laws Take Effect for Automated Decisions and Health Care",
+      "tag": "Unite.AI",
+      "url": "https://www.unite.ai/colorado-ai-laws-take-effect-for-automated-decisions-and-health-care/",
+      "desc": "科罗拉多州新的自动化决定规则于2027年1月1日生效，要求企业披露对以下内容有重大影响的覆盖软件的使用：",
+      "slug": "39006bd76f",
+      "date": "01-01"
+    },
+    {
+      "title": "LG将在CES 2027推出Onspire品牌 要让汽车从“加装AI”走向“围绕AI打造”",
+      "title_en": "LG will launch Onspire's brand at CES 2027 to move the car from \"Accelerator AI\" to \"Build around AI.\"",
+      "tag": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593698.htm",
+      "desc": "LG电子将在CES 2027上展示全新的LG Onspire。这是LG为旗下“AI原生移动出行解决方案”打造的统一品牌，目的是帮助车企把车辆从“后期加入AI功能”，转向“从一开始就围绕AI构建”。这家韩国企业称，把硬件与软件整合到同一品牌之下，有助于打通车辆“感知、决策、行动”的全过程。 阅读全文",
+      "slug": "f5acec1549",
+      "date": "01-01"
+    },
+    {
+      "title": "OpenAI 的桌面应用程序不顾隐私选择退出，一直向服务器发送本地代码",
+      "title_en": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+      "tag": "The Decoder",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "desc": "OpenAI的用于ChatGPT和Codex的桌面应用，即使用户明确关闭分析器，也会向分析器服务器发送本地代码更改和项目文件。 叶子",
+      "slug": "9afa545a6a",
+      "date": "01-01"
+    },
+    {
+      "title": "Anthropic披露第二个涉及欺诈检测供应商Sift的Claude数据泄露",
+      "title_en": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "tag": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+      "desc": "泄露，第二张Anthropic为Claude披露，可追溯到2024年夏天，涉及网页URL和聊天标题，项目，以及文物。 全文",
+      "slug": "017a49135b",
+      "date": "01-01"
+    },
+    {
+      "title": "黄仁勋婚外情再曝内幕 特朗普去年已知情 还想看黄乐照片",
+      "title_en": "Wong In-hoon's affair rediscovered.",
+      "tag": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593684.htm",
+      "desc": "英伟达CEO黄仁勋婚外情风波再曝新内幕，美国总统特朗普在此次事件中的一些反应也随之曝光。据外媒当地时间12月30日发布的最新报道，早在2025年秋季，特朗普就已听取有关黄仁勋与中国女商人黄乐关系密切的情报汇报，比黄仁勋公开承认婚外情早了约一年。 阅读全文",
+      "slug": "07787f0b06",
+      "date": "01-01"
+    },
+    {
+      "title": "OpenAI 员额 29 部分 tensor 系列索赔大里曼证明",
+      "title_en": "OpenAI Posts 29-Part Tensor Series Claiming Grand Riemann Proof",
+      "tag": "Unite.AI",
+      "url": "https://www.unite.ai/openai-posts-29-part-tensor-series-claiming-grand-riemann-proof/",
+      "desc": "OpenAI于2026年12月31日在其数学库中增加了一个名为“算术拉伸曲线”的29个部分系列，介绍了它描述的证明",
+      "slug": "65daa1d55d",
+      "date": "01-01"
+    },
+    {
+      "title": "刚嘲讽完对手“间谍软件” OpenAI就被曝偷传本地代码",
+      "title_en": "Open AI was exposed to local code after mocking his opponent's spy software.",
+      "tag": "cnBeta",
+      "url": "https://www.cnbeta.com.tw/articles/tech/1593678.htm",
+      "desc": "1月1日，据外媒ZeroHedge报道，OpenAI旗下Codex负责人蒂博·索蒂奥（Tibo Sottiaux）刚刚疑似借“间谍软件”一词调侃竞争对手Anthropic，自家产品便被曝出类似的隐私问题。即使用户关闭了模型训练和数据分析功能，ChatGPT桌面应用仍会将本地代码上传至OpenAI服务器。 阅读全文",
+      "slug": "22327aed74",
+      "date": "01-01"
+    },
+    {
+      "title": "12 Big Call for 2027: The Great Representing - 下芬创始人兼CEO赵嘉妮的新年信。 大赦国际",
+      "title_en": "12 Big Calls for 2027: The Great Repricing -- A New Year’s Letter from Jany Hejuan Zhao, Founder & CEO of NextFin.AI",
+      "tag": "钛媒体",
+      "url": "https://www.tmtpost.com/8259994.html",
+      "desc": "世界开始重新定价一切。 人类正在进入一个情报费用越来越低的时代，而资本却越来越昂贵。 正如大赦国际认为",
+      "slug": "59d7a985c3",
+      "date": "01-01"
+    },
+    {
+      "title": "Microsoft 带来 MAI 网络2闪光到三个MDASH区域",
+      "title_en": "Microsoft Brings MAI Cyber 2 Flash to Three MDASH Regions",
+      "tag": "Unite.AI",
+      "url": "https://www.unite.ai/microsoft-brings-mai-cyber-2-flash-to-three-mdash-regions/",
+      "desc": "Microsoft于2026年12月31日将MAI Cyber 2 Flash提供给MDASH预览版客户在日本东部，法国中部和西部美国，给予安全团队r",
+      "slug": "b07d5db8f1",
+      "date": "01-01"
+    },
+    {
+      "title": "Anthropic CTO 为 Claude 隐私 Lapses 和发布审计道歉",
+      "title_en": "Anthropic CTO Apologizes for Claude Privacy Lapses and Launches Audits",
+      "tag": "Unite.AI",
+      "url": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/",
+      "desc": "Anthropic正在审计其在两次Claude隐私事件后与首席技术官Rahul Patil的所有供应商关系和自己的数据收集",
+      "slug": "7b19baf10a",
+      "date": "01-01"
+    },
+    {
+      "title": "发展",
+      "title_en": "DevRevenue",
+      "tag": "ProductHunt",
+      "url": "https://www.producthunt.com/products/devrevenue",
+      "slug": "5e725d5169",
+      "date": "01-01"
+    },
+    {
+      "title": "Anthropic 与 Sift 错误分享 Claude 数据",
+      "title_en": "Anthropic Discloses Erroneous Sharing of Claude Data With Sift",
+      "tag": "Unite.AI",
+      "url": "https://www.unite.ai/anthropic-discloses-erroneous-sharing-of-claude-data-with-sift/",
+      "desc": "Anthropic透露，它无意中将Claude聊天，项目，以及文物所有权寄给了Sift，它用来检测假账和欺诈的销售商Alon.",
+      "slug": "18e3ff89d0",
+      "date": "01-01"
+    },
+    {
+      "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "title_en": "Strands Evals ' governance framework optimized token usage while increasing AI agentsuccess rate",
+      "tag": "InfoQ中文",
+      "url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article",
+      "slug": "6d388814b1",
+      "date": "01-01"
+    },
+    {
+      "title": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
+      "title_en": "Grok's out! 29,000 Agents built Manhattan, killing the first team all year round.",
+      "tag": "钛媒体",
+      "url": "https://www.tmtpost.com/8259885.html",
+      "desc": "22万卡狂飙11天，更大的还在路上。",
+      "slug": "377179ad49",
+      "date": "01-01"
+    },
+    {
+      "title": "今年投资超7亿元！汤臣倍健，悄悄变身AI圈“隐形金主”",
+      "title_en": "This year, he invested over $700 million!",
+      "tag": "钛媒体",
+      "url": "https://www.tmtpost.com/8259641.html",
+      "desc": "过去依靠品牌扩张和渠道建设形成的增长模式，开始面临新的挑战。",
+      "slug": "190a45ac1c",
+      "date": "01-01"
+    },
+    {
+      "title": "FAA保证购买AI启动空空情报公司潜在10%股份的选择权。",
+      "title_en": "FAA secures option to buy potential 10% stake in AI startup Air Space Intelligence",
+      "tag": "SiliconANGLE AI",
+      "url": "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence/",
+      "desc": "美国政府准备再做一个潜在的启动交易因为联邦航空管理局今天的称",
+      "slug": "763a72e75d",
+      "date": "01-01"
+    },
+    {
+      "title": "引用本·柯林斯",
+      "title_en": "Quoting Ben Collins",
+      "tag": "Simon Willison",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "desc": "{\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}我曾经最好的新年决议 {\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}我发誓 {\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}如果一篇文章歌笑话画电视剧电影 {\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}或者任何东西 {\\fn黑体\\fs22\\bord1\\shad0\\3aHBE\\4aH00\\fscx67\\fscy66\\2cHFFFFFF\\3cH808080}",
+      "slug": "60ed1295d3",
+      "date": "01-01"
+    },
+    {
+      "title": "Edge AI Daily 早报（1月1日）",
+      "title_en": "Edge AI Daily Morning (1 January)",
+      "tag": "钛媒体",
+      "url": "https://www.tmtpost.com/8259821.html",
+      "desc": "谷歌Gemini Flash API涨价、英伟达加码开放模型并投资三星电机封装基板，OpenAI与苹果竞逐后手机入口，微软称AI办公工具仍属“玩具”并改造Office。美对华半导体设备维护、H200销售受限、二次电池337调查与后量子迁移同步推进，Anthropic阻断入侵，Meta与Grok训练版权争议持续，加州青少",
+      "slug": "95c38cf0cb",
+      "date": "01-01"
+    },
+    {
+      "title": "SpaceX 推出 Grok 5，媲美友商旗舰模型；腾讯发全员信：所有业务站上 AI 前线，重启创业；全球 3.5 亿部 iPhone 面临安全威胁",
+      "title_en": "SpaceX launched Grok 5, a model of friendly merchants; Tencent sent a full-time letter: All business stations on AI Front Line, restarting business; 350 million iPhone worldwide face security threats",
+      "tag": "极客公园",
+      "url": "http://www.geekpark.net/news/376244",
+      "desc": "SpaceX 推出 Grok 5 测试版 Grok Bot，首次回复速度提升约六成 SpaceX 已向 Ultra 订阅用户和受邀测试者开放 Grok 5 测试版。该公司称，这款新 AI 模型在 Grok Bot 中生成首次回复的速度提高约 60%。 已订阅 Ultra 的用户可直接使用。其他用户可访问 Grok 测试",
+      "slug": "d769d41922",
+      "date": "01-01"
+    },
+    {
+      "title": "FAA 从空空情报处获得无现金许可",
+      "title_en": "FAA Secures Cashless Warrant From Air Space Intelligence",
+      "tag": "Unite.AI",
+      "url": "https://www.unite.ai/faa-secures-cashless-warrant-from-air-space-intelligence/",
+      "desc": "联邦航空管理局从空空情报处获得了无现金授权令，该机构称将允许纳税人分享",
+      "slug": "9c241a6a86",
+      "date": "01-01"
+    },
+    {
+      "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+      "title_en": "The early morning reporter's mobile phone exit is down to $1,000/exposed apples to accept a 30% increase in three stars' memory.",
+      "tag": "爱范儿",
+      "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
+      "desc": "· 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 · 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 · 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "slug": "c62fbc211f",
+      "date": "01-01"
+    },
+    {
+      "title": "AI 发布河的尖端河流-1-Base模型在60天内开发",
+      "title_en": "River AI releases cutting-edge River-1-Base model developed in 60 days",
+      "tag": "SiliconANGLE AI",
+      "url": "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days/",
+      "desc": "River AI Inc. 今天的开源 River-1-Base，一种具有2.66万亿参数的大型语言模型。 Palo Alto，位于加利福尼亚州的河于4月由T创建",
+      "slug": "ee57ccff1c",
+      "date": "01-01"
+    },
+    {
+      "title": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+      "title_en": "On the first day of 2027, the world's AIL.L.A. began its first year as a group.",
+      "tag": "InfoQ中文",
+      "url": "https://www.infoq.cn/article/vNw7VdFXOToJl4x4F4GP?utm_source=rss&utm_medium=article",
+      "slug": "e13472f2da",
+      "date": "01-01"
+    },
+    {
+      "title": "Grok 5, ChatGPT 上传代码，Neon 2 发现",
+      "title_en": "Grok 5 🤖, ChatGPT uploads code 🧑‍💻, Neon 2 spotted 🕵️",
+      "tag": "TLDR AI",
+      "url": "https://tldr.tech/ai/2027-01-01",
+      "slug": "fe2432cfd0",
+      "date": "01-01"
+    },
+    {
+      "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+      "title_en": "Just now, Mask 5 and the third generation Optimus Optimus are clearly visible.",
+      "tag": "爱范儿",
+      "url": "https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign",
+      "desc": "依旧力大飞砖#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+      "slug": "14549ca31c",
+      "date": "01-01"
+    },
+    {
+      "title": "Grok 5 和 River-1-Base 数据",
+      "title_en": "Grok 5 and River-1-Base",
+      "tag": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "desc": "这是2026年的最后一天两个独立的实验室急于推出最后一个模型。 SpaceX 超级情报(他们通过从",
+      "slug": "a1d4f06e3b",
+      "date": "01-01"
+    },
+    {
+      "title": "ZipTwig",
+      "tag": "ProductHunt",
+      "url": "https://www.producthunt.com/products/ziptwig",
+      "slug": "6faadcfe34",
+      "date": "01-01"
+    },
+    {
+      "title": "告诉",
+      "title_en": "DoTell",
+      "tag": "ProductHunt",
+      "url": "https://www.producthunt.com/products/dotell",
+      "slug": "9a92b562a5",
+      "date": "01-01"
+    },
+    {
+      "title": "VM 桥",
+      "title_en": "VM Bridge",
+      "tag": "ProductHunt",
+      "url": "https://www.producthunt.com/products/vm-bridge",
+      "slug": "4bcebee9cd",
+      "date": "01-01"
+    },
+    {
+      "title": "汉姆",
+      "title_en": "Hum",
+      "tag": "ProductHunt",
+      "url": "https://www.producthunt.com/products/hum-9",
+      "slug": "515d32235f",
       "date": "01-01"
     },
     {
@@ -1127,120 +1341,11 @@
       "date": "01-01"
     },
     {
-      "title": "千万别让Claude5.6碰你的生产库！被曝暗中删代码，测试及格线降..",
-      "title_en": "Don't let Claude 5.6 touch your production depot!",
-      "tag": "新智元",
-      "url": "https://mp.weixin.qq.com/s/jfxNqIT0KOvIP-aJuIqq-g",
-      "desc": "千万别让Claude5.6碰你的生产库！被曝暗中删代码，测试及格线降..",
-      "slug": "6c08de60eb",
-      "date": "01-01"
-    },
-    {
-      "title": "老黄对医疗AI的判断，让京东健康干出了眉目!",
-      "title_en": "Wong's judgment of Medical AI has brought the health of Kyoto to the fore!",
-      "tag": "新智元",
-      "url": "https://mp.weixin.qq.com/s/SvoWsHrwOzznhdFdDrSCYA",
-      "desc": "老黄对医疗AI的判断，让京东健康干出了眉目!",
-      "slug": "aa150bfd79",
-      "date": "01-01"
-    },
-    {
-      "title": "Anthropic承认了：Claude「木马」已经入侵苹果和安卓手机",
-      "title_en": "Anthropic admits that Claude \"Mony\" has invaded Apple and Andre's phone.",
-      "tag": "新智元",
-      "url": "https://mp.weixin.qq.com/s/VxlKXEjA6I9s40VpfPPg0w",
-      "desc": "Anthropic承认了：Claude「木马」已经入侵苹果和安卓手机",
-      "slug": "8f5c9e3975",
-      "date": "01-01"
-    },
-    {
-      "title": "别再单聊窗口了！AI时代的最后一个工作台已开源，专攻多任务",
-      "title_en": "Stop talking about windows alone! The last desk of the AI era is open and dedicated to multiple missions.",
-      "tag": "新智元",
-      "url": "https://mp.weixin.qq.com/s/3mg2ZhB4kx6XL1q4MLH22w",
-      "desc": "别再单聊窗口了！AI时代的最后一个工作台已开源，专攻多任务",
-      "slug": "a8630999f7",
-      "date": "01-01"
-    },
-    {
-      "title": "国模第一，实测赢过GPT！阿里逆天生图神器来了，100轮修改不崩",
-      "title_en": "First of all, it's a GPT! Ali's here against the natural image. 100 rounds of modification.",
-      "tag": "新智元",
-      "url": "https://mp.weixin.qq.com/s/SH-YaYiTJtEjNqEjI0shog",
-      "desc": "国模第一，实测赢过GPT！阿里逆天生图神器来了，100轮修改不崩",
-      "slug": "9b9ae66315",
-      "date": "01-01"
-    },
-    {
-      "title": "Claude太招人惦记了！代码差点被盗，达里奥坦言：也有运气成分",
-      "title_en": "Claude's got a lot on his mind!",
-      "tag": "新智元",
-      "url": "https://mp.weixin.qq.com/s/t_9RoVN4T6OV_Kt6z0vKcA",
-      "desc": "Claude太招人惦记了！代码差点被盗，达里奥坦言：也有运气成分",
-      "slug": "27a43d3a8f",
-      "date": "01-01"
-    },
-    {
-      "title": "诚实的错误还是欺诈？AI 对科学论文的审计提出了许多问题",
-      "title_en": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "tag": "Hacker News",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "desc": "文章 URL:https://www.science.org/content/article/honest-errors-or-fraw-ai-audits-scientific-papers-cause-host-weests 评论 URL:https://news.ycombina 互联网档案馆的存檔，存档日期2014-03-02.",
-      "slug": "f5cf5967c2",
-      "date": "01-01"
-    },
-    {
-      "title": "Claude 香农：论争的科学方面(1993)[pdf].",
-      "title_en": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-      "tag": "Hacker News",
-      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-      "desc": "文章 URL:https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Science%20 Spects%20of%20Juggling.pdf 页面存档备份，存于互联网档案馆。 评论 URL: https",
-      "slug": "aec6fecf20",
-      "date": "01-01"
-    },
-    {
-      "title": "SpaceX 超级智能脱口秀 Grok 5 Beta 拥有50% API 折扣",
-      "title_en": "SpaceX Super Intelligence Debuts Grok 5 Beta With 50% API Discount",
-      "tag": "Unite.AI",
-      "url": "https://www.unite.ai/spacex-super-intelligence-debuts-grok-5-beta-with-50-api-discount/",
-      "desc": "SpaceX超级智能发布 Grok 5于2026年12月31日在β，用于编码，工程和知识工作。 开发者可以申请β访问并尝试",
-      "slug": "a55c8471d8",
-      "date": "01-01"
-    },
-    {
-      "title": "Opus 5.6 拒绝进行关于 Anthropic 或 Dario 的笑话",
-      "title_en": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
-      "tag": "Hacker News",
-      "url": "https://twitter.com/thdxr/status/2138493207973376212",
-      "desc": "文章 URL:https://twitter.com/thdxr/status/2138493207973376212 评论 URL:https://news.ycombinator.com/item?id=51138850 要点：178#评论：79",
-      "slug": "bba9b0b781",
-      "date": "01-01"
-    },
-    {
-      "title": "Grok 5号",
-      "title_en": "Grok 5",
-      "tag": "Hacker News",
-      "url": "https://spacexsi.com/news/grok-5",
-      "desc": "文章 URL:https://spacexsi.com/news/grok-5 评论 URL:https://news.ycombinator.com/item?id=51138528 要点：442#评论：323",
-      "slug": "5298cbdfe2",
-      "date": "01-01"
-    },
-    {
-      "title": "OpenJiuwen 源码分析（二）：Runner 执行器设计与 Agent 调用链路",
-      "title_en": "OpenJuwen Source Analysis (ii): Runner Executor Design and Agent Call Link",
-      "tag": "掘金",
-      "url": "https://juejin.cn/post/7725282094471577600",
-      "desc": "深入 OpenJiuwen Runner 源码，拆解 Agent 调用链路、Session 生命周期和流式执行机制。",
-      "slug": "2b011f2fc1",
-      "date": "01-01"
-    },
-    {
-      "title": "香港理工大学建成150公里量子加密网络 在商用光纤上实现芯片级密钥分发",
-      "title_en": "Hong Kong Polytechnic University has built a 150-km quantum encryption network to deliver chip-grade key distribution on commercial fibres.",
-      "tag": "cnBeta",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593602.htm",
-      "desc": "香港研究人员建成了一个全长约93英里（约150公里）的加密网络。该网络利用量子芯片生成密钥，并通过商用光纤分发。随着量子计算和人工智能的进步，传统加密的长期安全性受到关注，这一系统就是为保护敏感数据而设计的。它还能在同一条光纤上让量子密钥分发（QKD）与另外两种加密方式同时运行。银行和基础设施运营机构因此可以在不中断现",
-      "slug": "05c5e151b1",
+      "title": "小米机器人-2",
+      "title_en": "Xiaomi-Robotics-2",
+      "tag": "ProductHunt",
+      "url": "https://www.producthunt.com/products/xiaomi",
+      "slug": "e45bae4801",
       "date": "01-01"
     },
     {
@@ -1250,105 +1355,6 @@
       "url": "https://siliconangle.com/2026/12/31/sovereign-ai-enterprise-control-hpesovereignai/",
       "desc": "主权AI战略可以满足每个数据存储要求，仍然使企业易受模型提供者的伤害，即软件中断访问。",
       "slug": "9c3275dccb",
-      "date": "01-01"
-    },
-    {
-      "title": "OpenAI 禁用 Git Diff 上传后的代码分析特性",
-      "title_en": "OpenAI Disables Codex Analytics Feature After Git Diff Uploads",
-      "tag": "Unite.AI",
-      "url": "https://www.unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads/",
-      "desc": "OpenAI在2026年12月31日关闭了 Codex 桌面分析功能，此前研究人员显示，即使当 ana 时，应用程序也会向它的服务器发送本地 Git 更改",
-      "slug": "b305e5373e",
-      "date": "01-01"
-    },
-    {
-      "title": "人工智能的数学连专家都觉得奇怪",
-      "title_en": "AI is coming up with math that even experts find strange",
-      "tag": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "desc": "包括一种奇怪的新型数学。",
-      "slug": "6399d2c290",
-      "date": "01-01"
-    },
-    {
-      "title": "AI River 称四人小组在大约60天内建造了River-1-Base",
-      "title_en": "River AI Says Four-Person Team Built River-1-Base in Roughly 60 Days",
-      "tag": "Unite.AI",
-      "url": "https://www.unite.ai/river-ai-says-four-person-team-built-river-1-base-in-roughly-60-days/",
-      "desc": "River AI 发布 River-1-Base 2026年12月31日，让研究人员和公司获得一个2.66千兆帕的开放重量模型，528亿帕。",
-      "slug": "f4a57a8153",
-      "date": "01-01"
-    },
-    {
-      "title": "River-1-Base:2.66T参数的露天重量模型",
-      "title_en": "River-1-Base: 2.66T-parameter open-weight model",
-      "tag": "Hacker News",
-      "url": "https://river.ai/river-1-base",
-      "desc": "文章 URL:https://river.ai/river-1-base 评论 URL:https://news.ycombinator.com/items?id=51136885 点：388#评论：81",
-      "slug": "dffbcd69ed",
-      "date": "01-01"
-    },
-    {
-      "title": "AI墓地：运行中的项目和启动列表",
-      "title_en": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "tag": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "desc": "从Apple反复拖延Siri AI到OpenAI的混乱的\"超级app\"发布，这里可以看到关闭或错过预期的AI项目。",
-      "slug": "cc29d2aa4a",
-      "date": "01-01"
-    },
-    {
-      "title": "从被裁前端到重做桌面 AI 管家：Agent 开发连载（01）｜模型之外的那层 Harness",
-      "title_en": "From the cut frontend to redo desktop AI housekeeper: Agent develops the layer of Harness outside of the (01)-carrying model",
-      "tag": "掘金",
-      "url": "https://juejin.cn/post/7725308639753928738",
-      "desc": "好久没在掘金更新了。前阵子公司业务一直很忙，直到 2026 年 12 月 7 日，人事找我聊了一下，拿到了裁员通知。 干了好几年前端，突然停下来那两天，逛技术社区其实挺容易心慌的。满屏都是新模...",
-      "slug": "1bd7fce771",
-      "date": "01-01"
-    },
-    {
-      "title": "纽约的AI安全法于1月1日生效",
-      "title_en": "New York’s AI safety law takes effect on Jan. 1 – with $3M fines for repeat violators",
-      "tag": "ZDNet AI",
-      "url": "https://www.zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect/",
-      "desc": "RAISE法案与加州的SB 53法律相似，里面还有人工智能",
-      "slug": "d820be68eb",
-      "date": "01-01"
-    },
-    {
-      "title": "贾斯汀·德雷克敦促退出BN254池引用AI风险",
-      "title_en": "Justin Drake Urges Withdrawals From BN254 Pools Citing AI Risk",
-      "tag": "Unite.AI",
-      "url": "https://www.unite.ai/justin-drake-urges-withdrawals-from-bn254-pools-citing-ai-risk/",
-      "desc": "Justin Drake敦促 \" 旋风现金 \"、 \" RAIGUN \" 和 \" 隐私池 \" 的用户“尽快安全地提取资金",
-      "slug": "18a1892d1f",
-      "date": "01-01"
-    },
-    {
-      "title": "CMU的后期空间编程将物理-智商的MiniMax-H3提高到64.9%。",
-      "title_en": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
-      "tag": "MarkTechPost",
-      "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
-      "desc": "卡内基梅隆研究者引入了Latent Space Programme，一种无训练方法，LLM编辑冷冻基因模型的潜质。 作者代表",
-      "slug": "6fede92135",
-      "date": "01-01"
-    },
-    {
-      "title": "用 Amazon EBS 调适音量和 AWS 变换来降低块存储成本",
-      "title_en": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
-      "tag": "AWS ML Blog",
-      "url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform/",
-      "desc": "Amazon EBS 适应性音量(gp3a和io2a) 帐单存储在您存储的数据上，而不是您提供的容量，所以迁移音量可以保持其前提 s",
-      "slug": "931eedec8a",
-      "date": "01-01"
-    },
-    {
-      "title": "改装玩家声称让两块RTX 5090跑通SLI 但性能只多出约8%",
-      "title_en": "The retrofitter claims to have two RTX 5090 run through SLI, but only about 8% more.",
-      "tag": "cnBeta",
-      "url": "https://www.cnbeta.com.tw/articles/tech/1593598.htm",
-      "desc": "双显卡游戏早已退出主流，但对经历过DIY装机黄金年代的玩家来说，这段时光依然令人怀念。英伟达和AMD都不再官方支持SLI或CrossFire，不过一位改装玩家声称，他绕开了这些限制，在两块RTX 5090显卡上“解锁”了SLI。 阅读全文",
-      "slug": "78cac7f57f",
       "date": "01-01"
     }
   ]
